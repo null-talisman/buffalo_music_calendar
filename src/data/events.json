@@ -351,21 +351,6 @@
     }
   },
   {
-    "id": "mohawk-place-2026-11-27-depeche-mode-vs-new-order-transmission-dance-par",
-    "band": "Depeche Mode vs. New Order Transmission Dance Party",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-11-27T20:00:00-05:00",
-    "price": "$10",
-    "summary": "It’s a black celebration on Black Friday! The Transmission crew are back once again playing nothing but the best of these two legendary artists. Get there early for the cocktail hour, where they’ll be playing music from other projects the members of these bands end up in.",
-    "eventUrl": "https://www.facebook.com/events/2149395185935812",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "DJ"
-  },
-  {
     "id": "sportsmens-tavern-mitchs-infidels-reunion-show-sportsmens",
     "band": "Mitch’s Infidels Reunion Show",
     "venue": "Sportsmen's Tavern",
@@ -391,126 +376,6 @@
       "url": "https://sportsmensbuffalo.com/stages/the-cave/"
     },
     "genre": "Tribute"
-  },
-  {
-    "id": "mr-goodbar-2026-11-27-1st-floor-crush-crush-crush",
-    "band": "Crush, Crush, Crush",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-11-27T21:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "babeville-buffalo-womens-gifts-market-2",
-    "band": "Buffalo Women's Gifts Market",
-    "venue": "Babeville",
-    "startsAt": "2026-11-28T11:00:00-05:00",
-    "summary": "Asbury · Buffalo Women's Gifts Holiday Market in Asbury Hall November 28th 2026",
-    "eventUrl": "https://babevillebuffalo.com/events/buffalo-womens-gifts-market-2/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "duende-3578097",
-    "band": "Mimosas & Minuets",
-    "venue": "Duende",
-    "startsAt": "2026-11-28T13:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3578097",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "the-caz-rabbit-jaw-matinee-show-28-nov",
-    "band": "RABBIT JAW - Matinee Show",
-    "venue": "The Caz",
-    "startsAt": "2026-11-28T13:30:00-05:00",
-    "price": "$10",
-    "summary": "Doors 12:30 pm. Show 1:30 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/rabbit-jaw-matinee-show-28-nov",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-11-28-jony-james-band",
-    "band": "Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-11-28T14:00:00-05:00",
-    "price": "Free",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54",
-    "band": "Celtic Sessions",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-28T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/celtic-sessions-october-yhw2w-ygf54",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-11-28",
-    "band": "Live German Music with our HAUS RESIDENCY!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-11-28T17:30:00-05:00",
-    "summary": "🇩🇪🍺 PROST! THE HAUS RESIDENCY IS HERE! Nothing sounds quite like Hofbräuhaus Buffalo with live German music filling the Haus! Our Haus Residency brings authentic Bavarian energy to the stage with rotating 2-piece and 3-piece performances featuring accordion, clarinet and all…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-haus-residency/2026-11-28/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "German"
-  },
-  {
-    "id": "duende-3707807",
-    "band": "Tom Stahl & the Dangerfields",
-    "venue": "Duende",
-    "startsAt": "2026-11-28T18:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3707807",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "electric-city-the-whitney-mariah-throwback-hits-show",
-    "band": "The Whitney & Mariah Throwback Hits Show",
-    "venue": "Electric City",
-    "startsAt": "2026-11-28T19:00:00-05:00",
-    "price": "$39–$80",
-    "summary": "The Whitney & Mariah Throwback Hits Show celebrates the timeless music of two iconic artists, Whitney Houston and Mariah Carey. This electrifying tribute brings together a talented cast of performers who pay homage to the legendary hits that defined a generation. With a focus…",
-    "eventUrl": "https://electriccity.com/events/the-whitney-mariah-throwback-hits-show/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    }
   },
   {
     "id": "mohawk-place-2026-11-28-grrrls-to-the-front-perilous-the-mean-reds-velve",
@@ -578,71 +443,6 @@
       "name": "The Cave",
       "kind": "website",
       "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    }
-  },
-  {
-    "id": "the-caz-badlands-tribute-to-bruce-springsteen-28-nov",
-    "band": "BADLANDS: Tribute To Bruce Springsteen",
-    "venue": "The Caz",
-    "startsAt": "2026-11-28T20:00:00-05:00",
-    "price": "$23.51–$28.66",
-    "summary": "Doors 6:30 pm. Show 8:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/badlands-tribute-to-bruce-springsteen-28-nov",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    },
-    "genre": "Rock"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-saturday-dj-late-night-2026-11-28",
-    "band": "Saturday DJ LATE NIGHT!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-11-28T21:00:00-05:00",
-    "summary": "Join us every Saturday 9PM-Midnight with special DJ Performances!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/saturday-dj-late-night/2026-11-28/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "DJ"
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5",
-    "band": "The Sideways",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-11-28T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "nietzsches-sleaze-ball-anniversary",
-    "band": "Sleaze Ball: 3-Ish-Year Anniversary Party",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-28T21:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sleaze-ball-anniversary",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "town-ballroom-back-2-the-ballroom-iii-one-final-time",
-    "band": "Back 2 The Ballroom III: One Final Time",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-11-28T21:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/back-2-the-ballroom-iii-one-final-time/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
     }
   },
   {
@@ -4040,5 +3840,19 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "mohawk-place-2027-01-11-musicology-trivia",
+    "band": "Musicology Trivia",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-11T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    },
+    "genre": "Trivia"
   }
 ]
