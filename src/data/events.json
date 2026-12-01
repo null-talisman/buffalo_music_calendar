@@ -338,270 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "buffalo-iron-works-mack-geiger",
-    "band": "Mack Geiger w/ Trey Pendley",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-11-27T20:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/mack-geiger/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "sportsmens-tavern-mitchs-infidels-reunion-show-sportsmens",
-    "band": "Mitch’s Infidels Reunion Show",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-11-27T20:00:00-05:00",
-    "summary": "Sportsmens presents Mitch’s Infidels Reunion Show Friday, November 27, 2026 $15ad/$20door 6pm Doors, 8pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/mitchs-infidels-reunion-show-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "the-cave-the-smiths-etc-tribute-to-the-smiths-the-cave",
-    "band": "THE SMITHS etc Tribute to The Smiths",
-    "venue": "The Cave",
-    "startsAt": "2026-11-27T20:00:00-05:00",
-    "summary": "The Cave presents THE SMITHS etc Tribute to The Smiths Fri, Nov 27 The Cave 71 Military Rd, Buffalo, NY 14207 Doors 7pm • Show 8pm The Smiths etc, a tribute to The Smiths, return on Black Friday to The Cave for another lively and engaging celebration of the greatest and most…",
-    "eventUrl": "https://sportsmensbuffalo.com/single/the-smiths-etc-tribute-to-the-smiths-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    },
-    "genre": "Tribute"
-  },
-  {
-    "id": "mohawk-place-2026-11-28-grrrls-to-the-front-perilous-the-mean-reds-velve",
-    "band": "Grrrls to the Front: Perilous, The Mean Reds, Velvet Bethany, Jennifer Rose",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-11-28T19:00:00-05:00",
-    "price": "$10",
-    "summary": "All female-positive, female-fronted bands!",
-    "eventUrl": "https://www.facebook.com/events/1137554328725184",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "Punk"
-  },
-  {
-    "id": "bpo-home-alone-film-in-concert-2026-11-28",
-    "band": "Home Alone Film in Concert",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-11-28T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text] Ron Spigelman, conductor Amherst Central High School Concert Chorale Justin Pomietlarz, Director of Choral Activities See the holiday classic in the most joyful way, with the full film on screen while your BPO performs John Williams’…",
-    "eventUrl": "https://bpo.org/event/home-alone-film-in-concert/2026-11-28/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "buffalo-iron-works-workingmans-dead-19",
-    "band": "Workingman’s Dead",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-11-28T20:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/workingmans-dead-19/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-11-28-2nd-floor-doors-johnny-the-man-kids",
-    "band": "Johnny & The Man Kids",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-11-28T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "the-cave-roger-bryan-the-orphans-record-release-show-w-failures-union-eugene-palmer-the-cave",
-    "band": "Roger Bryan & The Orphans Record Release Show w/Failures Union, Eugene Palmer",
-    "venue": "The Cave",
-    "startsAt": "2026-11-28T20:00:00-05:00",
-    "summary": "Roger Bryan & The Orphans Record Release Show w/Failures Union, Eugene Palmer – The Cave",
-    "eventUrl": "https://sportsmensbuffalo.com/single/roger-bryan-the-orphans-record-release-show-w-failures-union-eugene-palmer-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-brunch-live-with-brian-beaudry-a-very-merry-beaudry-brunch",
-    "band": "Brunch LIVE with Brian Beaudry! A Very Merry Beaudry Brunch!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-11-29T11:00:00-05:00",
-    "summary": "🎄🎸 A VERY MERRY BEAUDRY BRUNCH! 🍺 Christkindlmarkt weekend just got a little louder! Join us for brunch and live music with Brian Beaudry , known from two Buffalo favorites, Nerds Gone Wild and Nineties by Nature! Brian is going acoustic for a special Sunday set packed with…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/brunch-live-with-brian-beaudry-a-very-merry-beaudry-brunch/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    }
-  },
-  {
-    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4",
-    "band": "90s Brunch W/ Ed Wyner",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-11-29T13:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "sportsmens-tavern-freightrains-15th-annual-toy-drive-sportsmens",
-    "band": "Freightrain’s 15th Annual Toy Drive",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-11-29T14:00:00-05:00",
-    "summary": "Sportsmens presents Freightrain’s 15th Annual Toy Drive Sunday, November 29, 2026 $20.00 + Online Fee 2pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/freightrains-15th-annual-toy-drive-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "bpo-home-alone-film-in-concert-2026-11-29",
-    "band": "Home Alone Film in Concert",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-11-29T14:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text] Ron Spigelman, conductor Amherst Central High School Concert Chorale Justin Pomietlarz, Director of Choral Activities See the holiday classic in the most joyful way, with the full film on screen while your BPO performs John Williams’…",
-    "eventUrl": "https://bpo.org/event/home-alone-film-in-concert/2026-11-29/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "nietzsches-autonomous-vehicles-1",
-    "band": "Autonomous Vehicles",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-29T15:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/autonomous-vehicles-1",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "duende-3600910",
-    "band": "John Bacon Jazz",
-    "venue": "Duende",
-    "startsAt": "2026-11-29T16:00:00-05:00",
-    "summary": "Monthly on every last Sunday",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3600910",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l",
-    "band": "Piano Party w Ann Philippone",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-29T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/ann-philippone-oct-2026-7z6jb-ybx2l",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Piano"
-  },
-  {
-    "id": "sportsmens-tavern-marty-party-w-the-jacklords-isolators-irving-klaws-steam-donkeys-and-more-sportsmens",
-    "band": "Marty Party w/ The Jacklords, Isolators, Irving Klaws, Steam Donkeys and more",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-11-29T19:00:00-05:00",
-    "summary": "Sportsmens presents Marty Party Sunday, November 29, 2026 6pm Doors, 7pm Showtime $20.00 + Online Fee Johnny Dowd Shaking Hands Artimis X Thee Isolators Greg Klyma Steam Donkeys Pine Fever Irving Klaws Jacklords",
-    "eventUrl": "https://sportsmensbuffalo.com/single/marty-party-w-the-jacklords-isolators-irving-klaws-steam-donkeys-and-more-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    },
-    "genre": "Country"
-  },
-  {
-    "id": "the-cave-from-belfast-to-buffalo-a-tribute-to-van-morrison-the-cave",
-    "band": "From Belfast to Buffalo A Tribute to Van Morrison",
-    "venue": "The Cave",
-    "startsAt": "2026-11-29T19:00:00-05:00",
-    "summary": "The Cave presents From Belfast to Buffalo A Tribute to Van Morrison Sunday, November 29, 2026 $20.00 + Online Fee 6pm Doors, 7pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/from-belfast-to-buffalo-a-tribute-to-van-morrison-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    },
-    "genre": "Tribute"
-  },
-  {
-    "id": "town-ballroom-jkyl-hyde",
-    "band": "JKYL & HYDE",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-11-29T19:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/jkyl-hyde/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee",
-    "band": "Jazz Cache",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-29T20:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-feathery-down",
-    "band": "Feathery Down",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-11-30T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/feathery-down",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
     "id": "mohawk-place-2026-11-30-musicology-trivia",
     "band": "Musicology Trivia",
     "venue": "Mohawk Place",
@@ -641,19 +377,6 @@
     "genre": "Country"
   },
   {
-    "id": "mohawk-place-2026-12-01-the-damone-jackson-outcome",
-    "band": "The Damone Jackson Outcome",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-01T19:00:00-05:00",
-    "price": "$10",
-    "eventUrl": "https://www.facebook.com/events/1759520911981802/1759521021981791",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
     "id": "rec-room-i-am-the-avalanche",
     "band": "I Am The Avalanche",
     "venue": "Rec Room",
@@ -664,6 +387,19 @@
       "name": "Rec Room",
       "kind": "website",
       "url": "https://recroombuffalo.com/concerts/"
+    }
+  },
+  {
+    "id": "mohawk-place-2026-12-01-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-01T21:00:00-05:00",
+    "price": "$10",
+    "eventUrl": "https://www.facebook.com/events/1759520911981802/1759521021981791",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -1089,19 +825,6 @@
     }
   },
   {
-    "id": "mohawk-place-2026-12-05-jony-james-band",
-    "band": "Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-05T14:00:00-05:00",
-    "price": "Free",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
     "id": "duende-3641002",
     "band": "Holiday Singalong Extravaganza",
     "venue": "Duende",
@@ -1126,6 +849,19 @@
       "url": "https://www.nietzschesbuffalo.com/events-music"
     },
     "genre": "Folk"
+  },
+  {
+    "id": "mohawk-place-2026-12-05-jony-james-band",
+    "band": "Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-05T17:00:00-05:00",
+    "price": "Free",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
   },
   {
     "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-12-05",
@@ -1516,9 +1252,9 @@
     "id": "mohawk-place-2026-12-08-the-damone-jackson-outcome",
     "band": "The Damone Jackson Outcome",
     "venue": "Mohawk Place",
-    "startsAt": "2026-12-08T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "startsAt": "2026-12-08T21:00:00-05:00",
+    "price": "$10",
+    "eventUrl": "https://www.facebook.com/events/1073766038352940/1073766148352929",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -1607,6 +1343,34 @@
     "genre": "Open Mic"
   },
   {
+    "id": "mohawk-place-2026-12-09-war-on-women-makewar",
+    "band": "War On Women, MakeWar",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-09T19:00:00-05:00",
+    "price": "$18 adv + fees",
+    "summary": "Riot Squad Media presents · War On Women are from Baltimore. MakeWar are from Brooklyn, via Venezuela and Colombia.",
+    "eventUrl": "https://www.facebook.com/events/953131877290387",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "the-caz-greg-zeis-owen-eichensehr-09-dec",
+    "band": "GREG ZEIS & OWEN EICHENSEHR",
+    "venue": "The Caz",
+    "startsAt": "2026-12-09T19:00:00-05:00",
+    "price": "$12",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/greg-zeis-owen-eichensehr-09-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
     "id": "bpo-cody-fry-christmas",
     "band": "Cody Fry Christmas",
     "venue": "Kleinhans Music Hall",
@@ -1619,19 +1383,6 @@
       "url": "https://bpo.org/events/"
     },
     "genre": "Classical"
-  },
-  {
-    "id": "mohawk-place-2026-12-09-war-on-women-makewar",
-    "band": "War On Women, MakeWar",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-09T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
   },
   {
     "id": "town-ballroom-daily-bread-vanishing-point-tour",
@@ -1669,6 +1420,20 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "mohawk-place-2026-12-10-relentless-moisture-pretty-good-state-university",
+    "band": "Relentless Moisture, Pretty Good State University, Silver Proof",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-10T19:00:00-05:00",
+    "price": "$10 adv / $15 at door",
+    "summary": "HAIL! Fredonia presents · Relentless Moisture has cultivated a devoted following at SUNY Fredonia over the years. Formed in 2022, the four-piece band features Jack Britt (bass), Andrew Springer (drums), Joe Wiegel, and Gordon Hall (vocals, guitar). They’ve since released their…",
+    "eventUrl": "https://www.facebook.com/events/4748906662096056",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -1722,19 +1487,6 @@
       "name": "Electric City",
       "kind": "website",
       "url": "https://electriccity.com/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-10-hail-fredonia-presents-relentless-moisture-prett",
-    "band": "HAIL! Fredonia presents: Relentless Moisture, Pretty Good State University, Silver Proof",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-10T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -1863,8 +1615,9 @@
     "band": "Hubris, Cemetery Echo, Vampiric Crypt",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-11T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "price": "$10 (21+) / $15 (18–20)",
+    "summary": "Coming of RAGE Productions presents · Cash only at the door.",
+    "eventUrl": "https://www.facebook.com/events/4538237803112492",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -2006,6 +1759,18 @@
     "genre": "Folk"
   },
   {
+    "id": "mohawk-place-2026-12-12-jony-james-band",
+    "band": "Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-12T17:00:00-05:00",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-12-12",
     "band": "Live German Music with our HAUS RESIDENCY!",
     "venue": "Hofbräuhaus Buffalo",
@@ -2018,18 +1783,6 @@
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     },
     "genre": "German"
-  },
-  {
-    "id": "duende-3578150",
-    "band": "Ulysses Lima",
-    "venue": "Duende",
-    "startsAt": "2026-12-12T18:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3578150",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
   },
   {
     "id": "electric-city-bingo-loco-presents-name-that-song-2",
@@ -2112,30 +1865,19 @@
     }
   },
   {
-    "id": "mohawk-place-2026-12-12-early-show-jony-james-band",
-    "band": "Early Show: Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
     "id": "mohawk-place-2026-12-12-new-finch-miranda-rites-lonely-daze",
     "band": "New Finch, Miranda Rites, Lonely Daze",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-12T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "price": "$10",
+    "summary": "New Finch is playing December 12th with the incredible Miranda Rites group. Plus, the show is opening with the FLABBERGASTING Lonely Daze twins who are sure to amaze you. If you enjoy live music and love being TOUCHED by the sweet sounds of alternative, classical, and art rock…",
+    "eventUrl": "https://www.facebook.com/events/935317862998832",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
-    }
+    },
+    "genre": "Classical"
   },
   {
     "id": "mr-goodbar-2026-12-12-2nd-floor-doors-evergreen-echoes-night-owls",
@@ -2149,6 +1891,20 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "the-cave-silent-legacy-the-music-of-melissa-etheridge-the-cave",
+    "band": "Silent Legacy The Music of Melissa Etheridge",
+    "venue": "The Cave",
+    "startsAt": "2026-12-12T20:00:00-05:00",
+    "summary": "The Cave presents Silent Legacy The Music of Melissa Etheridge Saturday, December 12, 2026 $10.00 7pm Doors, 8pm Showtime",
+    "eventUrl": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
+    "source": {
+      "name": "The Cave",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
+    },
+    "genre": "Tribute"
   },
   {
     "id": "the-caz-kurts-back-12-dec",
@@ -2715,7 +2471,7 @@
     "band": "Tom Hambridge Out Front",
     "venue": "Sportsmen's Tavern",
     "startsAt": "2026-12-19T15:00:00-05:00",
-    "summary": "Sportsmens presents Tom Hambridge Out Front Saturday, December 19, 2026 3pm $25.00 + Online fee",
+    "summary": "Sportsmens presents Tom Hambridge Out Front Saturday, December 19, 2026 3pm $25.00 + Online fee TOM HAMBRIDGE OUT FRONT The Songs. The Stories. The Show. Tom Hambridge is a five-time GRAMMY Award-winning songwriter, producer, vocalist, and drummer whose extraordinary career has…",
     "eventUrl": "https://sportsmensbuffalo.com/single/tom-hambridge-out-front-sportsmens/",
     "source": {
       "name": "Sportsmen's Tavern",
@@ -2750,6 +2506,19 @@
     "genre": "Folk"
   },
   {
+    "id": "duende-3643439",
+    "band": "Tom Stahl & the Dangerfields",
+    "venue": "Duende",
+    "startsAt": "2026-12-19T17:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643439",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Folk"
+  },
+  {
     "id": "hofbrauhaus-buffalo-holiday-show-with-the-bergholz-german-band",
     "band": "Holiday Show with the Bergholz German Band!",
     "venue": "Hofbräuhaus Buffalo",
@@ -2761,19 +2530,6 @@
       "kind": "website",
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     }
-  },
-  {
-    "id": "duende-3643439",
-    "band": "Tom Stahl & the Dangerfields",
-    "venue": "Duende",
-    "startsAt": "2026-12-19T18:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643439",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Folk"
   },
   {
     "id": "bpo-holiday-pops-2026-12-19",
@@ -3315,6 +3071,20 @@
     "genre": "Jam"
   },
   {
+    "id": "duende-3746679",
+    "band": "John Bacon Jazz",
+    "venue": "Duende",
+    "startsAt": "2026-12-27T16:00:00-05:00",
+    "summary": "Monthly on every last Sunday",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3746679",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Jazz"
+  },
+  {
     "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l-ddg27",
     "band": "Piano Party w Ann Philippone",
     "venue": "Nietzsche's",
@@ -3501,6 +3271,19 @@
     "genre": "Karaoke"
   },
   {
+    "id": "mohawk-place-2026-12-31-early-show-starjuice",
+    "band": "Early Show: Starjuice",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-31T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "mr-goodbar-2026-12-31-2nd-floor-doors-crush-crush-crush",
     "band": "Crush, Crush, Crush",
     "venue": "Mr. Goodbar",
@@ -3680,6 +3463,19 @@
     "genre": "Watch Party"
   },
   {
+    "id": "mohawk-place-2027-01-05-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-05T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "mr-goodbar-2027-01-05-1st-floor-rotating-djs",
     "band": "Rotating DJs",
     "venue": "Mr. Goodbar",
@@ -3705,6 +3501,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Karaoke"
+  },
+  {
+    "id": "mohawk-place-2027-01-07-happy-hour-tina-williams",
+    "band": "Happy Hour: Tina Williams",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-07T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
   },
   {
     "id": "mr-goodbar-2027-01-07-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
@@ -3802,6 +3611,19 @@
     }
   },
   {
+    "id": "buffalo-iron-works-spirit-of-the-bear-ramblewood",
+    "band": "Spirit of the Bear & Ramblewood",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-01-09T20:00:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
     "id": "mohawk-place-2027-01-09-david-bowie-tribute",
     "band": "David Bowie Tribute",
     "venue": "Mohawk Place",
@@ -3854,5 +3676,87 @@
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "the-caz-starring-buffalo-sings-broadway-y2k-12-jan",
+    "band": "Starring Buffalo sings Broadway Y2K - Show 1",
+    "venue": "The Caz",
+    "startsAt": "2027-01-12T19:00:00-05:00",
+    "price": "$35–$45",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/starring-buffalo-sings-broadway-y2k-12-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-12-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-12T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-12-1st-floor-rotating-djs",
+    "band": "Rotating DJs",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-12T22:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "babeville-bobby-rush-his-band",
+    "band": "Bobby Rush & His Band",
+    "venue": "Babeville",
+    "startsAt": "2027-01-13T19:00:00-05:00",
+    "summary": "Asbury · Soul of Buffalo presents Bobby Rush and his band",
+    "eventUrl": "https://babevillebuffalo.com/events/bobby-rush-his-band/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Soul"
+  },
+  {
+    "id": "the-caz-starring-buffalo-sings-broadway-y2k-show-2-13-jan",
+    "band": "Starring Buffalo sings Broadway Y2K - Show 2",
+    "venue": "The Caz",
+    "startsAt": "2027-01-13T19:00:00-05:00",
+    "price": "$35–$45",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/starring-buffalo-sings-broadway-y2k-show-2-13-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-13-attic-and-1st-floor-karaoke-and-rotating-live-mu",
+    "band": "Karaoke and rotating Live Music",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-13T21:00:00-05:00",
+    "summary": "Attic and 1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Karaoke"
   }
 ]
