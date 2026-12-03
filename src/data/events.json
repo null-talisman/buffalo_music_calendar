@@ -338,136 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-01-the-damone-jackson-outcome",
-    "band": "The Damone Jackson Outcome",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-01T21:00:00-05:00",
-    "price": "$10",
-    "eventUrl": "https://www.facebook.com/events/1759520911981802/1759521021981791",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-01-1st-floor-rotating-djs",
-    "band": "Rotating DJs",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-01T22:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "duende-3578111",
-    "band": "Tom Robert & the Mystics",
-    "venue": "Duende",
-    "startsAt": "2026-12-02T18:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3578111",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-open-mic-wing-night-2026-12-02",
-    "band": "Open Mic + Wing Night",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-02T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s see it! LOVE wings?! Let’s do it! Open Mic Night + Wing Night!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-02/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-wing-night-open-mic-night-with-mike-hund-2026-12-02",
-    "band": "Wing Night + Open Mic Night with Mike Hund",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-02T19:00:00-05:00",
-    "summary": "More info to come after 8/15, and will be available Facebook.",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/wing-night-open-mic-night-with-mike-hund/2026-12-02/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "the-caz-three-generations-one-christmas-movie-presentation-02-dec",
-    "band": "Three Generations, One Christmas -- Movie Presentation",
-    "venue": "The Caz",
-    "startsAt": "2026-12-02T19:00:00-05:00",
-    "summary": "Doors 5:30 pm. Show 7:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/three-generations-one-christmas-movie-presentation-02-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "town-ballroom-dexter-and-the-moonrocks-2",
-    "band": "Dexter and The Moonrocks",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-12-02T19:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    }
-  },
-  {
-    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram",
-    "band": "Wednesday Night Trivia in the Piano Room",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-02T19:30:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    },
-    "genre": "Trivia"
-  },
-  {
-    "id": "babeville-the-mid-week-vibe-xlix",
-    "band": "The Mid-Week Vibe XLIX",
-    "venue": "Babeville",
-    "startsAt": "2026-12-02T20:00:00-05:00",
-    "summary": "The 9th Ward · Holton & Powell Entertainment present The Mid Week Vibe live in The 9th Ward December 2 2026",
-    "eventUrl": "https://babevillebuffalo.com/events/the-mid-week-vibe-xlix/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "buffalo-iron-works-mihali",
-    "band": "Mihali w/ Stone Throwers",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-02T20:00:00-05:00",
-    "summary": "Mihali presents: Mihalidaze at Buffalo Iron Works on Wednesday, December 2nd! Mihali For Mihali, music behaves much like a living being. It grows, it matures, and it changes with a sentient consciousness and with whims of its own. And just like music, the Vermont-based singer,…",
-    "eventUrl": "https://buffaloironworks.com/event/mihali/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
     "id": "mr-goodbar-2026-12-02-attic-and-1st-floor-karaoke-and-rotating-live-mu",
     "band": "Karaoke and rotating Live Music",
     "venue": "Mr. Goodbar",
@@ -492,6 +362,19 @@
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
+  },
+  {
+    "id": "nietzsches-music-trivia-buffalo",
+    "band": "Music Trivia w Taylor Belling",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-03T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/music-trivia-buffalo",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Trivia"
   },
   {
     "id": "the-caz-st-francis-high-school-alumni-event-an-evening-of-music-at-the-caz-03-dec",
@@ -584,6 +467,18 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "nietzsches-band-named-sue-november",
+    "band": "Buffalo’s Band Named Sue",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-04T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/band-named-sue-november",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -721,6 +616,18 @@
     }
   },
   {
+    "id": "nietzsches-music-in-buffalo",
+    "band": "Palomino Eyes, Danny & The Planets, Chris Humel, & Cowboy Vampires",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-04T22:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/music-in-buffalo",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
     "id": "rec-room-honey-3",
     "band": "Honey",
     "venue": "Rec Room",
@@ -852,6 +759,19 @@
     }
   },
   {
+    "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54-89pyd-d7w28",
+    "band": "The Steam Donkeys: After Dark",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-05T19:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/celtic-sessions-october-yhw2w-ygf54-89pyd-d7w28",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Country"
+  },
+  {
     "id": "town-ballroom-aqueous-night-2",
     "band": "Aqueous [Night 2]",
     "venue": "Town Ballroom",
@@ -900,21 +820,6 @@
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
-  },
-  {
-    "id": "electric-city-morgan-page",
-    "band": "Morgan Page",
-    "venue": "Electric City",
-    "startsAt": "2026-12-05T20:00:00-05:00",
-    "price": "$24–$70",
-    "summary": "Morgan Page is a renowned American DJ and music producer, celebrated for his innovative approach to electronic dance music. With a career spanning over a decade, he has made a significant impact on the genre, known for his melodic house and progressive sounds that resonate with…",
-    "eventUrl": "https://electriccity.com/events/morgan-page/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    },
-    "genre": "Electronic"
   },
   {
     "id": "mr-goodbar-2026-12-05-2nd-floor-doors-blume",
@@ -970,6 +875,18 @@
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     },
     "genre": "DJ"
+  },
+  {
+    "id": "nietzsches-tba-late-night",
+    "band": "TBA",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-05T22:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/tba-late-night",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
   },
   {
     "id": "babeville-junior-jerry-jam-holiday-market-shakedown-street",
@@ -1249,6 +1166,19 @@
     "genre": "Burlesque"
   },
   {
+    "id": "nietzsches-greg-klyma-wed-2",
+    "band": "Greg Klyma",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-09T16:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Americana"
+  },
+  {
     "id": "duende-3678222",
     "band": "Taproom Trivia",
     "venue": "Duende",
@@ -1261,6 +1191,19 @@
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9",
+    "band": "Tyler Westcott",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-09T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Folk"
   },
   {
     "id": "hofbrauhaus-buffalo-open-mic-wing-night-2026-12-09",
@@ -1333,6 +1276,19 @@
     "genre": "Classical"
   },
   {
+    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47",
+    "band": "Wednesday Night Trivia in the Piano Room",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-09T19:30:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Trivia"
+  },
+  {
     "id": "town-ballroom-daily-bread-vanishing-point-tour",
     "band": "Daily Bread: Vanishing Point Tour",
     "venue": "Town Ballroom",
@@ -1359,6 +1315,31 @@
     "genre": "Karaoke"
   },
   {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-c23b9",
+    "band": "The Autonomous Vehicles",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-09T21:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-c23b9",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "buffalo-iron-works-artifakts-daily-bread-after-hours-w-fenetiks",
+    "band": "ARTIFAKTS Daily Bread After Hours w/ Fenetiks",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2026-12-09T23:30:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/artifakts-daily-bread-after-hours-w-fenetiks/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
     "id": "duende-3578140",
     "band": "Buffalo Choro Trio",
     "venue": "Duende",
@@ -1369,6 +1350,19 @@
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
+  },
+  {
+    "id": "nietzsches-abtrio-buffalo-october-nkjdw-26kcl",
+    "band": "Adam Bronstein & ABTrio",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-10T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/abtrio-buffalo-october-nkjdw-26kcl",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Jazz"
   },
   {
     "id": "mohawk-place-2026-12-10-relentless-moisture-pretty-good-state-university",
@@ -1492,6 +1486,19 @@
     "genre": "Folk"
   },
   {
+    "id": "nietzsches-willy-jacks-buffalo",
+    "band": "Greg Klyma & The Willy Jacks",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-11T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/willy-jacks-buffalo",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Americana"
+  },
+  {
     "id": "rec-room-dueling-pianos-4",
     "band": "Dueling Pianos",
     "venue": "Rec Room",
@@ -1516,6 +1523,20 @@
       "name": "Buffalo Iron Works",
       "kind": "website",
       "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
+    "id": "the-caz-holiday-ish-acoustic-holiday-show-11-dec",
+    "band": "HOLIDAY-ISH Acoustic Holiday Show",
+    "venue": "The Caz",
+    "startsAt": "2026-12-11T19:00:00-05:00",
+    "price": "$20–$25",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/holiday-ish-acoustic-holiday-show-11-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
     }
   },
   {
@@ -1596,6 +1617,20 @@
       "url": "https://sportsmensbuffalo.com/calendar/"
     },
     "genre": "Blues"
+  },
+  {
+    "id": "the-cave-old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave",
+    "band": "Old Time Rock n Roll Tribute to The Music of Bob Seger",
+    "venue": "The Cave",
+    "startsAt": "2026-12-11T20:00:00-05:00",
+    "summary": "The Cave presents Old Time Rock n Roll Tribute to The Music of Bob Seger Friday, December 11, 2026 $15.00 + Online Fee 7pm Doors, 8pm Showtime",
+    "eventUrl": "https://sportsmensbuffalo.com/single/old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave/",
+    "source": {
+      "name": "The Cave",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
+    },
+    "genre": "Rock"
   },
   {
     "id": "mr-goodbar-2026-12-11-1st-floor-off-the-wall",
@@ -2119,6 +2154,31 @@
     "genre": "Burlesque"
   },
   {
+    "id": "nietzsches-greg-klyma-wed-2-jczge",
+    "band": "Greg Klyma",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-16T16:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2-jczge",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Americana"
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf",
+    "band": "Elliot Schwartzman",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-16T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
     "id": "hofbrauhaus-buffalo-open-mic-wing-night-2026-12-16",
     "band": "Open Mic + Wing Night",
     "venue": "Hofbräuhaus Buffalo",
@@ -2160,6 +2220,19 @@
     }
   },
   {
+    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb",
+    "band": "Wednesday Night Trivia in the Piano Room",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-16T19:30:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Trivia"
+  },
+  {
     "id": "mr-goodbar-2026-12-16-attic-and-1st-floor-karaoke-and-rotating-live-mu",
     "band": "Karaoke and rotating Live Music",
     "venue": "Mr. Goodbar",
@@ -2172,6 +2245,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Karaoke"
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf-tfdc5",
+    "band": "Tyler Westcott Band",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-16T21:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf-tfdc5",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Folk"
   },
   {
     "id": "bpo-holiday-pops-2026-12-17",
@@ -2197,6 +2283,30 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "nietzsches-sitar-jams",
+    "band": "Naryan Padmanabha Sitar Jams",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-17T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "nietzsches-sitar-jams-5fjh9",
+    "band": "TBA",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-17T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -2277,6 +2387,18 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "nietzsches-willy-jacks-buffalo-sm2sl",
+    "band": "Ten Cent Howl & Yellowjack: MAP Fundrasier",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-18T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/willy-jacks-buffalo-sm2sl",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -2520,6 +2642,18 @@
     }
   },
   {
+    "id": "nietzsches-tba-bills-game",
+    "band": "TBA",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-19T20:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/tba-bills-game",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
     "id": "duende-3707921",
     "band": "Bears V Bills",
     "venue": "Duende",
@@ -2729,6 +2863,20 @@
     "genre": "Country"
   },
   {
+    "id": "jack-rabbit-christmas-drag-bingo",
+    "band": "Christmas Drag Bingo",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-22T18:30:00-05:00",
+    "summary": "CHRISTMAS DRAG BINGO WITH MARY JANE PRICE AT JACK RABBIT We had SO much fun last year, we had to bring it back! Get ready for a night of bingo, big laughs, fabulous drag, and Christmas fun at Jack Rabbit . Christmas inspired prizes on deck! Hosted by Mary Jane Price! - Tuesday,…",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/christmas-drag-bingo",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Trivia"
+  },
+  {
     "id": "mohawk-place-2026-12-22-the-damone-jackson-outcome",
     "band": "The Damone Jackson Outcome",
     "venue": "Mohawk Place",
@@ -2781,6 +2929,19 @@
     "genre": "Burlesque"
   },
   {
+    "id": "nietzsches-greg-klyma-wed-2-jczge-ss49l",
+    "band": "Greg Klyma",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-23T16:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2-jczge-ss49l",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Americana"
+  },
+  {
     "id": "duende-3721701",
     "band": "Helen & Marcia",
     "venue": "Duende",
@@ -2791,6 +2952,18 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf-87e6e",
+    "band": "Brody Schenk",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-23T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf-87e6e",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -2836,6 +3009,31 @@
     "genre": "Karaoke"
   },
   {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-2jbks",
+    "band": "Tyler Westcott",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-23T21:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-2jbks",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Folk"
+  },
+  {
+    "id": "nietzsches-sitar-jams-5nhg7",
+    "band": "Maria Sebastian’s Christmas Eve",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-24T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5nhg7",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
     "id": "mohawk-place-2026-12-24-gothic-christmas-with-cainite",
     "band": "Gothic Christmas with CAINITE",
     "venue": "Mohawk Place",
@@ -2861,6 +3059,18 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "nietzsches-open-late",
+    "band": "LATE OPEN",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-25T20:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/open-late",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
   },
   {
     "id": "duende-3722347",
@@ -3164,6 +3374,19 @@
     "genre": "Burlesque"
   },
   {
+    "id": "nietzsches-greg-klyma-wed-2-jczge-ss49l-j9e88",
+    "band": "Greg Klyma",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-30T16:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2-jczge-ss49l-j9e88",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    },
+    "genre": "Americana"
+  },
+  {
     "id": "duende-3643485",
     "band": "Mark Dux & the Bender Project",
     "venue": "Duende",
@@ -3174,6 +3397,18 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf-87e6e-mrzt6",
+    "band": "Buffalo Choro",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-30T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf-87e6e-mrzt6",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -3203,6 +3438,30 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Karaoke"
+  },
+  {
+    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf-87e6e-mrzt6-g86pk",
+    "band": "Laura Buckley & Katie Alessandra",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-30T21:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf-87e6e-mrzt6-g86pk",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "nietzsches-sitar-jams-5fjh9-ymb97",
+    "band": "TBA",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-31T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9-ymb97",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
   },
   {
     "id": "mohawk-place-2026-12-31-early-show-starjuice",
@@ -3243,6 +3502,18 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "nietzsches-sitar-jams-5fjh9-ymb97-pkjsl",
+    "band": "TBA",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-31T20:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9-ymb97-pkjsl",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
   },
   {
     "id": "town-ballroom-mersiv-2-night-packages",
@@ -3735,5 +4006,58 @@
       "url": "https://bpo.org/events/"
     },
     "genre": "Classical"
+  },
+  {
+    "id": "babeville-the-strictly-hip-january-residency-2027-night-2",
+    "band": "The Strictly Hip: January Residency Night 2",
+    "venue": "Babeville",
+    "startsAt": "2027-01-15T20:00:00-05:00",
+    "summary": "The 9th Ward · The Strictly Hip January Residency 2027 Night 2 Live in The 9th Ward",
+    "eventUrl": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-2/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Rock"
+  },
+  {
+    "id": "mohawk-place-2027-01-15-jon-spencer",
+    "band": "Jon Spencer",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-15T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-15-2nd-floor-doors-behind-the-walls-gumshoe-among-t",
+    "band": "Behind The Walls, Gumshoe, Among the Outcast",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-15T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-15-1st-floor-off-the-wall",
+    "band": "Off The Wall",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-15T21:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
   }
 ]
