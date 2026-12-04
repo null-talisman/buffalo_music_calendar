@@ -338,71 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mr-goodbar-2026-12-02-attic-and-1st-floor-karaoke-and-rotating-live-mu",
-    "band": "Karaoke and rotating Live Music",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-02T21:00:00-05:00",
-    "summary": "Attic and 1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Karaoke"
-  },
-  {
-    "id": "duende-3643472",
-    "band": "Doug Yeomans & Sue Kincaid",
-    "venue": "Duende",
-    "startsAt": "2026-12-03T18:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643472",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "nietzsches-music-trivia-buffalo",
-    "band": "Music Trivia w Taylor Belling",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-03T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/music-trivia-buffalo",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Trivia"
-  },
-  {
-    "id": "the-caz-st-francis-high-school-alumni-event-an-evening-of-music-at-the-caz-03-dec",
-    "band": "St Francis High School Alumni Event - An Evening of Music at The CAZ",
-    "venue": "The Caz",
-    "startsAt": "2026-12-03T18:00:00-05:00",
-    "summary": "Doors 5:30 pm. Show 6:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/st-francis-high-school-alumni-event-an-evening-of-music-at-the-caz-03-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "babeville-the-buffalodown-home-for-the-holidays-benefiting-compass-house",
-    "band": "The Buffalodown: Home for the Holidays, benefiting Compass House",
-    "venue": "Babeville",
-    "startsAt": "2026-12-03T18:30:00-05:00",
-    "summary": "The Buffalodown: Home for the Holidays, benefiting Compass House December 3 2026",
-    "eventUrl": "https://babevillebuffalo.com/events/the-buffalodown-home-for-the-holidays-benefiting-compass-house/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
     "id": "mohawk-place-2026-12-03-the-queers-johnny-revolting-the-barksdales-the-s",
     "band": "The Queers, Johnny Revolting, The Barksdales, The Sneers, Abandoned Trains, BastardBastardBastard",
     "venue": "Mohawk Place",
@@ -430,18 +365,6 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
-  },
-  {
-    "id": "nietzsches-annie-fungk-buffalo",
-    "band": "Annie in the Water & Fungkshui",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-03T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/annie-fungk-buffalo",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
   },
   {
     "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-12-04",
@@ -603,6 +526,18 @@
     "genre": "Tribute"
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22",
+    "band": "Grateful Sled",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-04T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "mr-goodbar-2026-12-04-1st-floor-middle-aged-dirtbags",
     "band": "Middle Aged Dirtbags",
     "venue": "Mr. Goodbar",
@@ -711,7 +646,7 @@
     "venue": "Mohawk Place",
     "startsAt": "2026-12-05T17:00:00-05:00",
     "price": "Free",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "eventUrl": "https://www.facebook.com/events/1644279521076243",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -877,6 +812,18 @@
     "genre": "DJ"
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-7gmkl",
+    "band": "Skyway / West Ferry",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-05T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-7gmkl",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "nietzsches-tba-late-night",
     "band": "TBA",
     "venue": "Nietzsche's",
@@ -913,6 +860,18 @@
       "name": "Buffalo Iron Works",
       "kind": "website",
       "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
+    "id": "jack-rabbit-the-sideways-5-xez22-7gmkl-gwpxc",
+    "band": "Linus and lucy in the sky with diamonds",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-06T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-7gmkl-gwpxc",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -979,6 +938,19 @@
       "url": "https://recroombuffalo.com/concerts/"
     },
     "genre": "Watch Party"
+  },
+  {
+    "id": "jack-rabbit-the-sideways-5-xez22-f4s6e",
+    "band": "Wild Once, Snakeland, and overgrowth - dungeon punk show",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-06T18:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f4s6e",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Punk"
   },
   {
     "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l-8mca3",
@@ -1086,6 +1058,18 @@
     "genre": "Country"
   },
   {
+    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3",
+    "band": "Grace Lougen and Friends",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-08T19:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "rec-room-keep-flying-eternal-boy",
     "band": "Keep Flying & Eternal Boy",
     "venue": "Rec Room",
@@ -1166,6 +1150,19 @@
     "genre": "Burlesque"
   },
   {
+    "id": "babeville-hallwalls-holiday-market",
+    "band": "Hallwalls Holiday Market",
+    "venue": "Babeville",
+    "startsAt": "2026-12-09T16:00:00-05:00",
+    "summary": "Wednesday, December 9, 2026 Hallwalls Holiday Market hosted @ Asbury Hall VIP 4-5pm*, General 5-8pm (VIP Tickets: Available via Hallwalls ) Join Hallwalls for their 2nd Annual Holiday Market; a festive, creative night at Hallwalls celebrating artists, community, and the spirit…",
+    "eventUrl": "https://babevillebuffalo.com/events/hallwalls-holiday-market/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    }
+  },
+  {
     "id": "nietzsches-greg-klyma-wed-2",
     "band": "Greg Klyma",
     "venue": "Nietzsche's",
@@ -1238,7 +1235,7 @@
     "band": "War On Women, MakeWar",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-09T19:00:00-05:00",
-    "price": "$18 adv + fees",
+    "price": "$18 adv + fees / $20 at door",
     "summary": "Riot Squad Media presents · War On Women are from Baltimore. MakeWar are from Brooklyn, via Venezuela and Colombia.",
     "eventUrl": "https://www.facebook.com/events/953131877290387",
     "source": {
@@ -1458,6 +1455,19 @@
     }
   },
   {
+    "id": "jack-rabbit-kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h",
+    "band": "Kitty Karaoke",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-10T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Karaoke"
+  },
+  {
     "id": "bpo-joanns-classical-christmas-2026-12-11",
     "band": "JoAnn’s Classical Christmas",
     "venue": "Kleinhans Music Hall",
@@ -1633,6 +1643,18 @@
     "genre": "Rock"
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2",
+    "band": "Slip Madigan",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-11T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "mr-goodbar-2026-12-11-1st-floor-off-the-wall",
     "band": "Off The Wall",
     "venue": "Mr. Goodbar",
@@ -1767,6 +1789,18 @@
       "url": "https://electriccity.com/"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "duende-3760040",
+    "band": "Sam Marabella & his band",
+    "venue": "Duende",
+    "startsAt": "2026-12-12T18:30:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3760040",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
   },
   {
     "id": "town-ballroom-strummerville-25-a-tribute-to-joe-strummer-and-the-clash",
@@ -1904,6 +1938,18 @@
     "genre": "DJ"
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-s8l3m",
+    "band": "Overhand Sam",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-12T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-s8l3m",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "hofbrauhaus-buffalo-%f0%9f%8e%bb%f0%9f%8d%b3-sunday-brunch-with-nashville-north-trio",
     "band": "🎻🍳 SUNDAY BRUNCH WITH NASHVILLE NORTH TRIO!",
     "venue": "Hofbräuhaus Buffalo",
@@ -1942,6 +1988,19 @@
       "kind": "website",
       "url": "https://buffaloironworks.com/events-calendar/"
     }
+  },
+  {
+    "id": "jack-rabbit-jazz-brunch-with-banjo-juice-jazz-band-4-8tlty",
+    "band": "Jazz Brunch With Banjo Juice Jazz Band",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-13T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jazz-brunch-with-banjo-juice-jazz-band-4-8tlty",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Jazz"
   },
   {
     "id": "nietzsches-grateful-dans-oct-2026-7y3pm-a6xe5",
@@ -2052,8 +2111,7 @@
     "id": "mohawk-place-2026-12-14-musicology-trivia",
     "band": "Musicology Trivia",
     "venue": "Mohawk Place",
-    "startsAt": "2026-12-14T20:00:00-05:00",
-    "timeTbd": true,
+    "startsAt": "2026-12-14T19:00:00-05:00",
     "eventUrl": "https://mohawkplacebuffalo.com/events/",
     "source": {
       "name": "Mohawk Place",
@@ -2089,16 +2147,15 @@
     "genre": "Country"
   },
   {
-    "id": "mohawk-place-2026-12-15-the-damone-jackson-outcome",
-    "band": "The Damone Jackson Outcome",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-15T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft",
+    "band": "Grace Lougen and Friends",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-15T19:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft",
     "source": {
-      "name": "Mohawk Place",
+      "name": "Jack Rabbit",
       "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -2112,6 +2169,19 @@
       "name": "Rec Room",
       "kind": "website",
       "url": "https://recroombuffalo.com/concerts/"
+    }
+  },
+  {
+    "id": "mohawk-place-2026-12-15-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-15T21:00:00-05:00",
+    "price": "$10",
+    "eventUrl": "https://www.facebook.com/events/1759520911981802/1759521011981792",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2310,6 +2380,20 @@
     }
   },
   {
+    "id": "mohawk-place-2026-12-17-evergreen-echoes-expert-witness-crimson-cactus",
+    "band": "Evergreen Echoes, Expert Witness, Crimson Cactus",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-17T19:00:00-05:00",
+    "price": "$12 adv / $15 at door",
+    "summary": "Photo City presents",
+    "eventUrl": "https://www.facebook.com/events/1093406326653533",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "buffalo-iron-works-ripe",
     "band": "Ripe w/ The Sideways",
     "venue": "Buffalo Iron Works",
@@ -2320,19 +2404,6 @@
       "name": "Buffalo Iron Works",
       "kind": "website",
       "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-17-evergreen-echoes-expert-witness-crimson-cactus",
-    "band": "Evergreen Echoes, Expert Witness, Crimson Cactus",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-17T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2348,6 +2419,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "jack-rabbit-kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h",
+    "band": "Kitty Karaoke",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-17T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Karaoke"
   },
   {
     "id": "bpo-holiday-pops-2026-12-18",
@@ -2390,6 +2474,19 @@
     }
   },
   {
+    "id": "mohawk-place-2026-12-18-happy-hour-jimyn-the-singing-mime",
+    "band": "Happy Hour: Jimyn the Singing Mime",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-18T18:00:00-05:00",
+    "summary": "A Mohawk holiday tradition",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "nietzsches-willy-jacks-buffalo-sm2sl",
     "band": "Ten Cent Howl & Yellowjack: MAP Fundrasier",
     "venue": "Nietzsche's",
@@ -2414,6 +2511,20 @@
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
     }
+  },
+  {
+    "id": "babeville-that-comedy-show-presents-st-jacobs-christmas-cabaret",
+    "band": "That Comedy Show presents: St. Jacob's Christmas Cabaret",
+    "venue": "Babeville",
+    "startsAt": "2026-12-18T20:00:00-05:00",
+    "summary": "That Comedy Show at Babeville presents St. Jacob's Christmas Cabaret live at The 9th Ward December 18th",
+    "eventUrl": "https://babevillebuffalo.com/events/that-comedy-show-presents-st-jacobs-christmas-cabaret/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Comedy"
   },
   {
     "id": "buffalo-iron-works-the-shakermakers-w-johnny-the-man-kids",
@@ -2444,31 +2555,31 @@
     "genre": "Rock"
   },
   {
-    "id": "mohawk-place-2026-12-18-happy-hour-jimyn-the-singing-mime",
-    "band": "Happy Hour: Jimyn the Singing Mime",
+    "id": "mohawk-place-2026-12-18-xxxmas-mohawk-place-s-holiday-party",
+    "band": "XXXMAS: Mohawk Place’s Holiday Party",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-18T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-18-xmas-party-the-glam-vamps-the-irving-klaws-prett",
-    "band": "Xmas Party: The Glam Vamps, The Irving Klaws, Pretty Good State University, Brass Pro",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-18T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "price": "$10 adv / $15 at door",
+    "summary": "The Glam Vamps, Adelaide, Pretty Good State University, and Brass Pro and the Waterfront Revivalists.",
+    "eventUrl": "https://www.facebook.com/events/1682480203518488",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Classical"
+  },
+  {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm",
+    "band": "The 1/2 trays",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-18T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
   },
   {
     "id": "mr-goodbar-2026-12-18-1st-floor-the-spin-wires-not-normal",
@@ -2493,6 +2604,18 @@
       "name": "Nietzsche's",
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-drbh7",
+    "band": "brunch with santa",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-19T10:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-drbh7",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -2575,6 +2698,18 @@
     "genre": "Folk"
   },
   {
+    "id": "mohawk-place-2026-12-19-jony-james-band",
+    "band": "Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-19T17:00:00-05:00",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "hofbrauhaus-buffalo-holiday-show-with-the-bergholz-german-band",
     "band": "Holiday Show with the Bergholz German Band!",
     "venue": "Hofbräuhaus Buffalo",
@@ -2616,25 +2751,13 @@
     "genre": "Folk"
   },
   {
-    "id": "mohawk-place-2026-12-19-early-show-jony-james-band",
-    "band": "Early Show: Jony James Band",
+    "id": "mohawk-place-2026-12-19-spooky-solstice-show-the-atrocity-tourist-hell-e",
+    "band": "Spooky Solstice Show: The Atrocity Tourist, Hell Ever After, DredNeks",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-19T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-19-the-atrocity-tourist-hell-ever-after-dredneks",
-    "band": "The Atrocity Tourist, Hell Ever After, DredNeks",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-19T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "price": "$15",
+    "summary": "Venture if you dare to a ghoultide spooky solstice at Mohawk Place featuring DredNeks, Hell Ever After and The Atrocity Tourist. Join us for an evening of riffs heavier than the lake effect!",
+    "eventUrl": "https://www.facebook.com/events/979130221929751",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -2692,6 +2815,18 @@
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     },
     "genre": "DJ"
+  },
+  {
+    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg",
+    "band": "90s Brunch W/ Ed Wyner",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-20T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
   },
   {
     "id": "bpo-holiday-pops-2026-12-20",
@@ -2798,6 +2933,19 @@
     }
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-32t22",
+    "band": "ugly emo christmas sweater party with fred mascherino and rookie of the year",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-20T20:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-32t22",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Emo"
+  },
+  {
     "id": "nietzsches-jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee-m5926",
     "band": "Jazz Cache",
     "venue": "Nietzsche's",
@@ -2875,6 +3023,18 @@
       "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft-l448f",
+    "band": "Grace Lougen and Friends",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-22T19:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft-l448f",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
   },
   {
     "id": "mohawk-place-2026-12-22-the-damone-jackson-outcome",
@@ -2995,6 +3155,19 @@
     "genre": "Open Mic"
   },
   {
+    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb-d5ms4",
+    "band": "Wednesday Night Trivia in the Piano Room",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-23T19:30:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb-d5ms4",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Trivia"
+  },
+  {
     "id": "mr-goodbar-2026-12-23-attic-and-1st-floor-karaoke-and-rotating-live-mu",
     "band": "Karaoke and rotating Live Music",
     "venue": "Mr. Goodbar",
@@ -3059,6 +3232,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "jack-rabbit-kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h-hh8xf",
+    "band": "Kitty Karaoke",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-24T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h-hh8xf",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Karaoke"
   },
   {
     "id": "nietzsches-open-late",
@@ -3202,6 +3388,18 @@
     "genre": "DJ"
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty",
+    "band": "Jukeboxxx",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-26T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "nietzsches-grateful-dans-oct-2026-7y3pm-yyd4m",
     "band": "The Grateful Dans",
     "venue": "Nietzsche's",
@@ -3321,6 +3519,18 @@
     "genre": "Country"
   },
   {
+    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft-l448f-2n6z9",
+    "band": "Grace Lougen and Friends",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-29T19:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft-l448f-2n6z9",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "the-caz-brandon-santini-29-dec",
     "band": "BRANDON SANTINI",
     "venue": "The Caz",
@@ -3424,6 +3634,19 @@
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb-d5ms4-7js6t",
+    "band": "Wednesday Night Trivia in the Piano Room",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-30T19:30:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb-d5ms4-7js6t",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Trivia"
   },
   {
     "id": "mr-goodbar-2026-12-30-attic-and-1st-floor-karaoke-and-rotating-live-mu",
@@ -3553,6 +3776,33 @@
     }
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s",
+    "band": "New Year’s Eve with Witty Tarbox",
+    "venue": "Jack Rabbit",
+    "startsAt": "2026-12-31T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
+    "id": "electric-city-yung-bleu-danileigh",
+    "band": "Yung Bleu & Danileigh",
+    "venue": "Electric City",
+    "startsAt": "2026-12-31T22:00:00-05:00",
+    "price": "$40–$150",
+    "summary": "DaniLeigh is an American singer, songwriter, rapper, and dancer known for her contemporary R&B sound infused with elements of hip-hop, Afrobeats, and drill. Born Danielle Leigh Curiel on December 20, 1994, in Miami, Florida, she began her career by posting vocal covers on…",
+    "eventUrl": "https://electriccity.com/events/yung-bleu-danileigh/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    },
+    "genre": "Hip-Hop"
+  },
+  {
     "id": "duende-3680379",
     "band": "STAFF HOLIDAY",
     "venue": "Duende",
@@ -3563,6 +3813,18 @@
       "name": "Duende",
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-fcthe",
+    "band": "New Year’s Day - singalong Brunch W/ Ed Wyner",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-01T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-fcthe",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -3579,6 +3841,19 @@
     }
   },
   {
+    "id": "mohawk-place-2027-01-01-dot-dot-curve-lil-reigndrop-samii-sykes-xdwild",
+    "band": "Dot Dot Curve, Lil Reigndrop, Samii Sykes, XDWILD",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-01T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "town-ballroom-mersiv-new-years-day",
     "band": "Mersiv – New Years Day",
     "venue": "Town Ballroom",
@@ -3591,6 +3866,32 @@
     }
   },
   {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s-abzbd",
+    "band": "Folkfaces",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-01T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s-abzbd",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Folk"
+  },
+  {
+    "id": "kleinhans-karen-new-year",
+    "band": "Karen New Year",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-02T13:00:00-05:00",
+    "summary": "A special celebration. A united community. A day to remember. Join us as we come together to honor our heritage, share traditions, and celebrate the richness of our cultures. All are welcome at this free-to-attend event!",
+    "eventUrl": "https://kleinhansbuffalo.org/event/karen-new-year/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://kleinhansbuffalo.org/events/"
+    }
+  },
+  {
     "id": "town-ballroom-king-buffalo-handsome-jack-3",
     "band": "King Buffalo & Handsome Jack",
     "venue": "Town Ballroom",
@@ -3600,6 +3901,19 @@
       "name": "Town Ballroom",
       "kind": "website",
       "url": "https://townballroom.com/events/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-02-dngr-presents-rafeeki-mikayli-and-sus-b2b-sour",
+    "band": "DNGR presents: Rafeeki, Mikayli and SuS. B2B Sour",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-02T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -3629,6 +3943,31 @@
     }
   },
   {
+    "id": "sportsmens-tavern-the-tragically-trip-sportsmens",
+    "band": "The Tragically Trip",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-01-02T20:00:00-05:00",
+    "summary": "Sportsmens presents The Tragically Trip Saturday, January 2, 2027 8pm $10.00 + online fee",
+    "eventUrl": "https://sportsmensbuffalo.com/single/the-tragically-trip-sportsmens/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s-abzbd-6gktm",
+    "band": "the allen degenerates",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-02T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s-abzbd-6gktm",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
     "id": "buffalo-iron-works-spongerave-buffalo",
     "band": "Spongerave Buffalo",
     "venue": "Buffalo Iron Works",
@@ -3654,12 +3993,12 @@
     }
   },
   {
-    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03",
+    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03-2",
     "band": "Buffalo Bills Viewing Party",
     "venue": "Rec Room",
     "startsAt": "2027-01-03T13:00:00-05:00",
     "summary": "With Buffalo Bills. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03/",
+    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03-2/",
     "source": {
       "name": "Rec Room",
       "kind": "website",
@@ -3748,6 +4087,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "jack-rabbit-kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h-hh8xf-nz73p",
+    "band": "Kitty Karaoke",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-07T21:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h-hh8xf-nz73p",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Karaoke"
   },
   {
     "id": "rec-room-dueling-pianos-5",
@@ -3882,6 +4234,19 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "jack-rabbit-jazz-brunch-with-banjo-juice-jazz-band-4-8tlty-nr9w7",
+    "band": "Jazz Brunch With Banjo Juice Jazz Band",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-10T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jazz-brunch-with-banjo-juice-jazz-band-4-8tlty-nr9w7",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Jazz"
   },
   {
     "id": "mohawk-place-2027-01-11-musicology-trivia",
@@ -4058,6 +4423,85 @@
       "name": "Mr. Goodbar",
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "bpo-dvorak-violin-concerto-2027-01-16",
+    "band": "Dvořák Violin Concerto",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-16T19:30:00-05:00",
+    "summary": "[vc_row][vc_column][vc_column_text css=””]**Single tickets for the 2026-27 season go on sale Saturday, July 11.** Valentina Peleggi, conductor Bella Hristova, violin DVO ŘÁ K Violin Concerto DVOŘÁK Symphony No. 5 Dvořák’s Violin Concerto combines lyrical warmth with quicksilver…",
+    "eventUrl": "https://bpo.org/event/dvorak-violin-concerto/2027-01-16/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://bpo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "mohawk-place-2027-01-16-early-show-jony-james-band",
+    "band": "Early Show: Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-16T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-16-geezer",
+    "band": "Geezer",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-16T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-16-2nd-floor-doors-crimson-cactus",
+    "band": "Crimson Cactus",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-16T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "nietzsches-houseplant-buffalo",
+    "band": "Houseplant",
+    "venue": "Nietzsche's",
+    "startsAt": "2027-01-16T20:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/houseplant-buffalo",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "electric-city-house-party",
+    "band": "House Party",
+    "venue": "Electric City",
+    "startsAt": "2027-01-16T21:30:00-05:00",
+    "price": "$12–$29",
+    "summary": "In order to purchase tickets, please click on the section you would like to purchase in. Doors: 7PM Show: 8PM This event is 18+ only. Valid Physical ID required for entry. Hey, welcome back to the 10s. Sticky red cup in hand. An ill-fitting pleather jacket or cardigan over a…",
+    "eventUrl": "https://electriccity.com/events/house-party/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
     }
   }
 ]
