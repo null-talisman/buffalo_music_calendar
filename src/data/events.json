@@ -338,19 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "nietzsches-songwriter-showcase-open-mic-buffalo-october-8rb7w-ndsm2-2zyb5",
-    "band": "Open Mic + Songwriter Showcase",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-07T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/songwriter-showcase-open-mic-buffalo-october-8rb7w-ndsm2-2zyb5",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Open Mic"
-  },
-  {
     "id": "duende-3674338",
     "band": "Open Mic hosted by Tom Stahl",
     "venue": "Duende",
@@ -540,22 +527,8 @@
     "band": "Open Mic + Wing Night",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-09T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s see it! LOVE wings?! Let’s do it! Open Mic Night + Wing Night!",
+    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
     "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-09/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-wing-night-open-mic-night-with-mike-hund-2026-12-09",
-    "band": "Wing Night + Open Mic Night with Mike Hund",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-09T19:00:00-05:00",
-    "summary": "More info to come after 8/15, and will be available Facebook.",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/wing-night-open-mic-night-with-mike-hund/2026-12-09/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -909,8 +882,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2026-12-11-2nd-floor-doors-hard-stop",
-    "band": "Hard Stop",
+    "id": "mr-goodbar-2026-12-11-2nd-floor-doors-hard-stop-just-a-girl-advice-for",
+    "band": "Hard Stop, Just a Girl, Advice for Strangers",
     "venue": "Mr. Goodbar",
     "startsAt": "2026-12-11T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -1108,21 +1081,6 @@
     "genre": "German"
   },
   {
-    "id": "electric-city-bingo-loco-presents-name-that-song-christmas-special",
-    "band": "Bingo Loco Presents: Name That Song – Christmas Special",
-    "venue": "Electric City",
-    "startsAt": "2026-12-12T18:00:00-05:00",
-    "price": "$33–$35",
-    "summary": "Bingo Loco is an immersive entertainment experience that reimagines traditional bingo by blending it with high-energy music, interactive games, and festive celebrations. At their Christmas Special event in Buffalo, attendees can expect a dynamic mix of holiday classics and…",
-    "eventUrl": "https://electriccity.com/events/bingo-loco-presents-name-that-song-christmas-special/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    },
-    "genre": "Trivia"
-  },
-  {
     "id": "duende-3760040",
     "band": "Sam Marabella & his band",
     "venue": "Duende",
@@ -1282,12 +1240,12 @@
     }
   },
   {
-    "id": "hofbrauhaus-buffalo-%f0%9f%8e%bb%f0%9f%8d%b3-sunday-brunch-with-nashville-north-trio",
-    "band": "🎻🍳 SUNDAY BRUNCH WITH NASHVILLE NORTH TRIO!",
+    "id": "hofbrauhaus-buffalo-%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio",
+    "band": "🎻🍳 SUNDAY LUNCH WITH NASHVILLE NORTH TRIO!",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-13T11:00:00-05:00",
-    "summary": "🎻🍳 SUNDAY BRUNCH WITH NASHVILLE NORTH TRIO! Live music, brunch and a little Nashville sound at the Haus! Join us for Sunday Brunch with the Nashville North Trio , featuring live guitar, fiddle and vocals for the perfect soundtrack to a December Sunday. Grab some brunch, order…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/%f0%9f%8e%bb%f0%9f%8d%b3-sunday-brunch-with-nashville-north-trio/",
+    "summary": "🎻🍳 SUNDAY LUNCH WITH NASHVILLE NORTH TRIO! Live music, brunch and a little Nashville sound at the Haus! Join us for Sunday Lunch with the Nashville North Trio , featuring live guitar, fiddle and vocals for the perfect soundtrack to a December Sunday. Grab some lunch, order a…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -1491,6 +1449,20 @@
     }
   },
   {
+    "id": "kleinhans-buffalo-chamber-music-society-yca-on-tour",
+    "band": "Buffalo Chamber Music Society: YCA On Tour",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2026-12-15T19:30:00-05:00",
+    "summary": "About YCA On Tour: Young Concert Artists, the concert management company that has discovered some of the greatest musicians of the past 65 years, has assembled a piano trio of outstanding young musicians for a national tour. — Program Repertoire : Haydn – “Gypsy” Trio in G…",
+    "eventUrl": "https://kleinhansbuffalo.org/event/buffalo-chamber-music-society-yca-on-tour/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://kleinhansbuffalo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
     "id": "rec-room-blitzkid-modern-hel-tour-2026",
     "band": "BLITZKID: Modern Hel Tour 2026",
     "venue": "Rec Room",
@@ -1585,22 +1557,8 @@
     "band": "Open Mic + Wing Night",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-16T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s see it! LOVE wings?! Let’s do it! Open Mic Night + Wing Night!",
+    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
     "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-16/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-wing-night-open-mic-night-with-mike-hund-2026-12-16",
-    "band": "Wing Night + Open Mic Night with Mike Hund",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-16T19:00:00-05:00",
-    "summary": "More info to come after 8/15, and will be available Facebook.",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/wing-night-open-mic-night-with-mike-hund/2026-12-16/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -1620,6 +1578,21 @@
       "kind": "website",
       "url": "https://recroombuffalo.com/concerts/"
     }
+  },
+  {
+    "id": "the-caz-greg-klyma-16-dec",
+    "band": "GREG KLYMA",
+    "venue": "The Caz",
+    "startsAt": "2026-12-16T19:00:00-05:00",
+    "price": "$12",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/greg-klyma-16-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    },
+    "genre": "Americana"
   },
   {
     "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb",
@@ -2464,22 +2437,8 @@
     "band": "Open Mic + Wing Night",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-23T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s see it! LOVE wings?! Let’s do it! Open Mic Night + Wing Night!",
+    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
     "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-23/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-wing-night-open-mic-night-with-mike-hund-2026-12-23",
-    "band": "Wing Night + Open Mic Night with Mike Hund",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-23T19:00:00-05:00",
-    "summary": "More info to come after 8/15, and will be available Facebook.",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/wing-night-open-mic-night-with-mike-hund/2026-12-23/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -2973,7 +2932,7 @@
     "band": "Open Mic + Wing Night",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-30T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s see it! LOVE wings?! Let’s do it! Open Mic Night + Wing Night!",
+    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
     "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-30/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
@@ -3031,6 +2990,20 @@
       "name": "Nietzsche's",
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "the-caz-caz-nye-the-early-ball-drop-featuring-make-me-smile-live-31-dec",
+    "band": "CAZ NYE: The Early Ball Drop Featuring MAKE ME SMILE LIVE!",
+    "venue": "The Caz",
+    "startsAt": "2026-12-31T19:00:00-05:00",
+    "price": "$127",
+    "summary": "Doors 6:00 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/caz-nye-the-early-ball-drop-featuring-make-me-smile-live-31-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
     }
   },
   {
@@ -3461,6 +3434,20 @@
       "url": "https://recroombuffalo.com/concerts/"
     },
     "genre": "Piano"
+  },
+  {
+    "id": "the-caz-honk-committe-08-jan",
+    "band": "HONK COMMITTE",
+    "venue": "The Caz",
+    "startsAt": "2027-01-08T19:00:00-05:00",
+    "price": "$15–$20",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/honk-committe-08-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
   },
   {
     "id": "babeville-the-strictly-hip-january-residency-2027-night-1",
