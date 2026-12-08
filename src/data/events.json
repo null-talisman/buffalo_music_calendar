@@ -338,202 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-05-2nd-annual-holiday-toy-drive",
-    "band": "2nd Annual Holiday Toy Drive",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-05T19:00:00-05:00",
-    "price": "$20 / $10 w/ toy",
-    "summary": "Chernobyl Agency presents · Inertia, Wandering Oak, Cease to Exist, Bifurcate, SCVRECRVW, Forever in Transit, Adelpohphagy, Sally Schaefer. Bring a toy and get in for $10.",
-    "eventUrl": "https://www.facebook.com/events/1365543425395164",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-05-2nd-floor-doors-blume",
-    "band": "Blume",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-05T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "babeville-junior-jerry-jam-holiday-market-shakedown-street",
-    "band": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
-    "venue": "Babeville",
-    "startsAt": "2026-12-06T12:00:00-05:00",
-    "summary": "Asbury · Junior Jerry Jam Holiday Shakedown Street in Asbury Hall November 30 2025",
-    "eventUrl": "https://babevillebuffalo.com/events/junior-jerry-jam-holiday-market-shakedown-street/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "buffalo-iron-works-santas-of-swig-2",
-    "band": "Santas of Swig",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-06T13:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/santas-of-swig-2/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-7gmkl-gwpxc",
-    "band": "Linus and lucy in the sky with diamonds",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-06T13:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-7gmkl-gwpxc",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "duende-3707608",
-    "band": "ABtrio",
-    "venue": "Duende",
-    "startsAt": "2026-12-06T14:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3707608",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "kleinhans-swingingholidays",
-    "band": "Swinging in the Holidays",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-06T14:00:00-05:00",
-    "summary": "Kleinhans Music Hall and JazzBuffalo are pleased to present Swinging in the Holidays featuring Champian Fulton and Carmen Bradford Sunday, December 6 | 2 PM The Mary Seaton Room Please note: this show has been moved to 2 PM Jazz at Kleinhans proudly continues a new holiday…",
-    "eventUrl": "https://kleinhansbuffalo.org/event/swingingholidays/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://kleinhansbuffalo.org/events/"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-dr-jazz-buffalo-oct-2026-azhbp-e26ba",
-    "band": "Dr. Jazz & the Jazz Bugs @ Nietszches Buffalo",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-06T15:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/dr-jazz-buffalo-oct-2026-azhbp-e26ba",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "duende-3707918",
-    "band": "Bills V Patriots",
-    "venue": "Duende",
-    "startsAt": "2026-12-06T16:25:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3707918",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "rec-room-buffalo-bills-viewing-party-2026-12-06",
-    "band": "Buffalo Bills Viewing Party",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-06T16:45:00-05:00",
-    "summary": "With Buffalo Bills. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2026-12-06/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    },
-    "genre": "Watch Party"
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-f4s6e",
-    "band": "Wild Once, Snakeland, and overgrowth - dungeon punk show",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-06T18:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f4s6e",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    },
-    "genre": "Punk"
-  },
-  {
-    "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l-8mca3",
-    "band": "Piano Party w Ann Philippone",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-06T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/ann-philippone-oct-2026-7z6jb-ybx2l-8mca3",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Piano"
-  },
-  {
-    "id": "nietzsches-jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee-36659",
-    "band": "Jazz Cache",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-06T20:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee-36659",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-the-complete-unknowns-nietzsches-buffalo-october-fl4dd-e3cfz",
-    "band": "The Complete Unknowns",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-07T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/the-complete-unknowns-nietzsches-buffalo-october-fl4dd-e3cfz",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "sportsmens-tavern-bill-kirchens-honky-tonk-holiday-show-sportsmens",
-    "band": "Bill Kirchen’s Honky Tonk Holiday Show!",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-12-07T19:00:00-05:00",
-    "summary": "Sportsmens presents Bill Kirchen’s Honky Tonk Holiday Show! Monday, December 7, 2026 5pm Doors, 7pm Showtime $30.00+ Online Fee HONKY TONK HOLIDAY TOUR! Bill Kirchen and The Two Turtle Doves (Jack Saunders and Rick Richards) will make a stop on their annual Honky Tonk Holiday…",
-    "eventUrl": "https://sportsmensbuffalo.com/single/bill-kirchens-honky-tonk-holiday-show-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    },
-    "genre": "Country"
-  },
-  {
     "id": "nietzsches-songwriter-showcase-open-mic-buffalo-october-8rb7w-ndsm2-2zyb5",
     "band": "Open Mic + Songwriter Showcase",
     "venue": "Nietzsche's",
@@ -603,7 +407,7 @@
     "band": "Keep Flying & Eternal Boy",
     "venue": "Rec Room",
     "startsAt": "2026-12-08T19:00:00-05:00",
-    "summary": "With Keep Flying, Eternal Boy, Sad Lonely, Creating a Sinner, Heart For Sale. 16 and up",
+    "summary": "With Keep Flying, Eternal Boy, Say Lonely, Creating a Sinner, Heart For Sale. 16 and up",
     "eventUrl": "https://recroombuffalo.com/tm-event/keep-flying-eternal-boy/",
     "source": {
       "name": "Rec Room",
@@ -1065,20 +869,6 @@
     }
   },
   {
-    "id": "the-caz-holiday-ish-acoustic-holiday-show-11-dec",
-    "band": "HOLIDAY-ISH Acoustic Holiday Show",
-    "venue": "The Caz",
-    "startsAt": "2026-12-11T19:00:00-05:00",
-    "price": "$20–$25",
-    "summary": "Doors 5:30 pm. Show 7:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/holiday-ish-acoustic-holiday-show-11-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
     "id": "town-ballroom-willie-nile-and-his-band",
     "band": "Willie Nile and His Band",
     "venue": "Town Ballroom",
@@ -1318,13 +1108,13 @@
     "genre": "German"
   },
   {
-    "id": "electric-city-bingo-loco-presents-name-that-song-2",
-    "band": "Bingo Loco Presents: Name That Song",
+    "id": "electric-city-bingo-loco-presents-name-that-song-christmas-special",
+    "band": "Bingo Loco Presents: Name That Song – Christmas Special",
     "venue": "Electric City",
     "startsAt": "2026-12-12T18:00:00-05:00",
     "price": "$33–$35",
-    "summary": "Bingo Loco is an innovative entertainment experience that combines the thrill of bingo with high-energy music and a vibrant party atmosphere. Known for its unique approach to the classic game, Bingo Loco has captured the attention of audiences around the world, offering an…",
-    "eventUrl": "https://electriccity.com/events/bingo-loco-presents-name-that-song-2/",
+    "summary": "Bingo Loco is an immersive entertainment experience that reimagines traditional bingo by blending it with high-energy music, interactive games, and festive celebrations. At their Christmas Special event in Buffalo, attendees can expect a dynamic mix of holiday classics and…",
+    "eventUrl": "https://electriccity.com/events/bingo-loco-presents-name-that-song-christmas-special/",
     "source": {
       "name": "Electric City",
       "kind": "website",
@@ -1576,7 +1366,7 @@
     "band": "The Susan Peters Jazz Band",
     "venue": "Duende",
     "startsAt": "2026-12-13T16:00:00-05:00",
-    "summary": "Monthly on every second Sunday Featuring: Abdul Rahman Qadir on drums, Piccirilli on upright bass, Wally Jederman on vibes and George Kane on guitar!",
+    "summary": "Monthly on every second Sunday featuring members of the Frederick Chopin Singing Society singing traditional Polish Carols",
     "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3667666",
     "source": {
       "name": "Duende",
@@ -1890,6 +1680,7 @@
     "band": "Sue Kincaid & Grace Lougen",
     "venue": "Duende",
     "startsAt": "2026-12-17T18:00:00-05:00",
+    "summary": "with Special Guest George Paleo on guitar!",
     "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643468",
     "source": {
       "name": "Duende",
@@ -2903,8 +2694,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2026-12-26-2nd-floor-doors-get-capone",
-    "band": "Get Capone",
+    "id": "mr-goodbar-2026-12-26-2nd-floor-doors-get-capone-johnny-the-man-kids",
+    "band": "Get Capone & Johnny & The Man Kids",
     "venue": "Mr. Goodbar",
     "startsAt": "2026-12-26T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -3779,8 +3570,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-09-2nd-floor-doors-wasn-t-a-phase",
-    "band": "Wasn't A Phase",
+    "id": "mr-goodbar-2027-01-09-2nd-floor-doors-sound-stolen",
+    "band": "Sound Stolen",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-09T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -4007,6 +3798,31 @@
     }
   },
   {
+    "id": "duende-3768143",
+    "band": "The Junkman's Choir",
+    "venue": "Duende",
+    "startsAt": "2027-01-16T18:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3768143",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "duende-3768157",
+    "band": "Dungeons & Drag Things",
+    "venue": "Duende",
+    "startsAt": "2027-01-16T19:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3768157",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Burlesque"
+  },
+  {
     "id": "bpo-dvorak-violin-concerto-2027-01-16",
     "band": "Dvořák Violin Concerto",
     "venue": "Kleinhans Music Hall",
@@ -4083,6 +3899,83 @@
       "name": "Electric City",
       "kind": "website",
       "url": "https://electriccity.com/"
+    }
+  },
+  {
+    "id": "duende-3768170",
+    "band": "The Wazmopolitans",
+    "venue": "Duende",
+    "startsAt": "2027-01-17T16:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3768170",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "sportsmens-tavern-messer-chups-nicky-diamonds-sportsmens",
+    "band": "Messer Chups! & Nicky Diamonds",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-01-19T19:00:00-05:00",
+    "summary": "Sportsmens presents Messer Chups! & Nicky Diamonds Tuesday, January 19, 2026 $25.00 + Online fee 5pm Doors, 7pm Showtime",
+    "eventUrl": "https://sportsmensbuffalo.com/single/messer-chups-nicky-diamonds-sportsmens/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-19-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-19T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-19-1st-floor-rotating-djs",
+    "band": "Rotating DJs",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-19T22:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-20-attic-and-1st-floor-karaoke-and-rotating-live-mu",
+    "band": "Karaoke and rotating Live Music",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-20T21:00:00-05:00",
+    "summary": "Attic and 1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Karaoke"
+  },
+  {
+    "id": "duende-3643664",
+    "band": "Doug Yeomans",
+    "venue": "Duende",
+    "startsAt": "2027-01-21T18:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643664",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
   }
 ]
