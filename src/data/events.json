@@ -338,205 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "duende-3674338",
-    "band": "Open Mic hosted by Tom Stahl",
-    "venue": "Duende",
-    "startsAt": "2026-12-08T18:00:00-05:00",
-    "summary": "Monthly on every second Tuesday",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3674338",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "duende-3674339",
-    "band": "Chess @ the Silos",
-    "venue": "Duende",
-    "startsAt": "2026-12-08T18:00:00-05:00",
-    "summary": "Monthly on every second Tuesday Free to enter! Trophy Awarded!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3674339",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "nietzsches-steam-donkeys-nietzsches-buffalo-october-9lc3j-899xa-twpyh",
-    "band": "The Steam Donkeys",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-08T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/steam-donkeys-nietzsches-buffalo-october-9lc3j-899xa-twpyh",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Country"
-  },
-  {
-    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3",
-    "band": "Grace Lougen and Friends",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-08T19:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "rec-room-keep-flying-eternal-boy",
-    "band": "Keep Flying & Eternal Boy",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-08T19:00:00-05:00",
-    "summary": "With Keep Flying, Eternal Boy, Say Lonely, Creating a Sinner, Heart For Sale. 16 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/keep-flying-eternal-boy/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    }
-  },
-  {
-    "id": "electric-city-kyle-gordon",
-    "band": "Kyle Gordon",
-    "venue": "Electric City",
-    "startsAt": "2026-12-08T20:00:00-05:00",
-    "price": "$25–$50",
-    "summary": "Kyle Gordon is an innovative artist known for his unique blend of pop and electronic music. With a sound that fuses catchy melodies with modern production techniques, he has quickly made a name for himself in the music industry. His engaging performances and charismatic…",
-    "eventUrl": "https://electriccity.com/events/kyle-gordon/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    },
-    "genre": "Electronic"
-  },
-  {
-    "id": "mohawk-place-2026-12-08-the-damone-jackson-outcome",
-    "band": "The Damone Jackson Outcome",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-08T21:00:00-05:00",
-    "price": "$10",
-    "eventUrl": "https://www.facebook.com/events/1073766038352940/1073766148352929",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-rust-belt-comedy-nietzsches-buffalo-october-3s2pe-bs3pd-9amm3",
-    "band": "Rust Belt Comedy Showcase",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-08T21:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/rust-belt-comedy-nietzsches-buffalo-october-3s2pe-bs3pd-9amm3",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Comedy"
-  },
-  {
-    "id": "mr-goodbar-2026-12-08-1st-floor-rotating-djs",
-    "band": "Rotating DJs",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-08T22:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "nietzsches-the-stripteasers-buffalo-october-klr6k-x32e2-pgdrm",
-    "band": "The Stripteasers Bar-Top Burlesque",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-08T22:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/the-stripteasers-buffalo-october-klr6k-x32e2-pgdrm",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Burlesque"
-  },
-  {
-    "id": "babeville-hallwalls-holiday-market",
-    "band": "Hallwalls Holiday Market",
-    "venue": "Babeville",
-    "startsAt": "2026-12-09T16:00:00-05:00",
-    "summary": "Wednesday, December 9, 2026 Hallwalls Holiday Market hosted @ Asbury Hall VIP 4-5pm*, General 5-8pm (VIP Tickets: Available via Hallwalls ) Join Hallwalls for their 2nd Annual Holiday Market; a festive, creative night at Hallwalls celebrating artists, community, and the spirit…",
-    "eventUrl": "https://babevillebuffalo.com/events/hallwalls-holiday-market/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-greg-klyma-wed-2",
-    "band": "Greg Klyma",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-09T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Americana"
-  },
-  {
-    "id": "duende-3678222",
-    "band": "Taproom Trivia",
-    "venue": "Duende",
-    "startsAt": "2026-12-09T18:00:00-05:00",
-    "summary": "Monthly on every second Wednesday Free to join! Prizes awarded!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3678222",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Trivia"
-  },
-  {
-    "id": "nietzsches-wednesdays-nietzsches-g7mj9",
-    "band": "Tyler Westcott",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-09T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-open-mic-wing-night-2026-12-09",
-    "band": "Open Mic + Wing Night",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-09T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-09/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
     "id": "mohawk-place-2026-12-09-war-on-women-makewar",
     "band": "War On Women, MakeWar",
     "venue": "Mohawk Place",
@@ -563,20 +364,6 @@
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
     }
-  },
-  {
-    "id": "bpo-cody-fry-christmas",
-    "band": "Cody Fry Christmas",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-09T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Ron Spigelman, conductor Cody Fry, piano, guitar, vocals Cody Fry brings a holiday concert shaped by orchestral color, storytelling, and a uniquely heartfelt tone. With Fry on piano, guitar, and vocals, the evening blends nostalgic…",
-    "eventUrl": "https://bpo.org/event/cody-fry-christmas/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
   },
   {
     "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47",
@@ -630,17 +417,18 @@
     }
   },
   {
-    "id": "buffalo-iron-works-artifakts-daily-bread-after-hours-w-fenetiks",
-    "band": "ARTIFAKTS Daily Bread After Hours w/ Fenetiks",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-09T23:30:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/artifakts-daily-bread-after-hours-w-fenetiks/",
+    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band-2026-12-10",
+    "band": "Live German Music with DIE HAUS BAND!",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2026-12-10T17:30:00-05:00",
+    "summary": "Nothing sounds quite like live German music filling our Haus! Get the full Hofbräuhaus experience with Die Haus Band as they bring authentic Bavarian energy to the stage with two & three-piece performances featuring accordion, clarinet and all the German favorites that keep the…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/2026-12-10/",
     "source": {
-      "name": "Buffalo Iron Works",
+      "name": "Hofbräuhaus Buffalo",
       "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "German"
   },
   {
     "id": "duende-3578140",
@@ -1067,12 +855,12 @@
     }
   },
   {
-    "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-12-12",
-    "band": "Live German Music with our HAUS RESIDENCY!",
+    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band-2026-12-12",
+    "band": "Live German Music with DIE HAUS BAND!",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-12T17:30:00-05:00",
-    "summary": "🇩🇪🍺 PROST! THE HAUS RESIDENCY IS HERE! Nothing sounds quite like Hofbräuhaus Buffalo with live German music filling the Haus! Our Haus Residency brings authentic Bavarian energy to the stage with rotating 2-piece and 3-piece performances featuring accordion, clarinet and all…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-haus-residency/2026-12-12/",
+    "summary": "Nothing sounds quite like live German music filling our Haus! Get the full Hofbräuhaus experience with Die Haus Band as they bring authentic Bavarian energy to the stage with two & three-piece performances featuring accordion, clarinet and all the German favorites that keep the…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/2026-12-12/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -1241,10 +1029,10 @@
   },
   {
     "id": "hofbrauhaus-buffalo-%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio",
-    "band": "🎻🍳 SUNDAY LUNCH WITH NASHVILLE NORTH TRIO!",
+    "band": "NASHVILLE NORTH TRIO!",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-13T11:00:00-05:00",
-    "summary": "🎻🍳 SUNDAY LUNCH WITH NASHVILLE NORTH TRIO! Live music, brunch and a little Nashville sound at the Haus! Join us for Sunday Lunch with the Nashville North Trio , featuring live guitar, fiddle and vocals for the perfect soundtrack to a December Sunday. Grab some lunch, order a…",
+    "summary": "The South comes to our Haus with the Nashville North Trio featuring live guitar, fiddle, & vocals for a perfect December Sunday. Grab some lunch, order a Hofbräu bier and enjoy live music while you finish your holiday shopping at our Christkindlmarkt. And don’t forget to visit…",
     "eventUrl": "https://www.hofbrauhausbuffalo.com/event/%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
@@ -1754,12 +1542,12 @@
     "genre": "Classical"
   },
   {
-    "id": "hofbrauhaus-buffalo-live-german-music-with-our-haus-residency-2026-12-18",
-    "band": "Live German Music with our HAUS RESIDENCY!",
+    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band-2026-12-18",
+    "band": "Live German Music with DIE HAUS BAND!",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-18T16:30:00-05:00",
-    "summary": "🇩🇪🍺 PROST! THE HAUS RESIDENCY IS HERE! Nothing sounds quite like Hofbräuhaus Buffalo with live German music filling the Haus! Our Haus Residency brings authentic Bavarian energy to the stage with rotating 2-piece and 3-piece performances featuring accordion, clarinet and all…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-haus-residency/2026-12-18/",
+    "summary": "Nothing sounds quite like live German music filling our Haus! Get the full Hofbräuhaus experience with Die Haus Band as they bring authentic Bavarian energy to the stage with two & three-piece performances featuring accordion, clarinet and all the German favorites that keep the…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/2026-12-18/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -2666,6 +2454,20 @@
     }
   },
   {
+    "id": "the-cave-the-outta-hand-band-holiday-jam-the-cave",
+    "band": "The Outta Hand Band Holiday Jam",
+    "venue": "The Cave",
+    "startsAt": "2026-12-26T20:00:00-05:00",
+    "summary": "The Cave presents The Outta Hand Band Holiday Jam Saturday, December 26, 2026 7pm Doors, 8pm Showtime $10ad + Online fee /$12door",
+    "eventUrl": "https://sportsmensbuffalo.com/single/the-outta-hand-band-holiday-jam-the-cave/",
+    "source": {
+      "name": "The Cave",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
+    },
+    "genre": "Jam"
+  },
+  {
     "id": "hofbrauhaus-buffalo-saturday-dj-late-night-2026-12-26",
     "band": "Saturday DJ LATE NIGHT!",
     "venue": "Hofbräuhaus Buffalo",
@@ -3250,8 +3052,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-02-2nd-floor-doors-glizzy-mcguire",
-    "band": "Glizzy McGuire",
+    "id": "mr-goodbar-2027-01-02-2nd-floor-doors-glizzy-mcguire-bd2-creating-a-si",
+    "band": "Glizzy McGuire, BD2 & Creating A Sinner",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-02T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -3517,6 +3319,20 @@
     }
   },
   {
+    "id": "the-caz-petty-project-the-music-of-tom-petty-09-jan",
+    "band": "PETTY PROJECT - The Music Of Tom Petty",
+    "venue": "The Caz",
+    "startsAt": "2027-01-09T19:00:00-05:00",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/petty-project-the-music-of-tom-petty-09-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    },
+    "genre": "Rock"
+  },
+  {
     "id": "buffalo-iron-works-spirit-of-the-bear-ramblewood",
     "band": "Spirit of the Bear & Ramblewood",
     "venue": "Buffalo Iron Works",
@@ -3557,8 +3373,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-09-2nd-floor-doors-sound-stolen",
-    "band": "Sound Stolen",
+    "id": "mr-goodbar-2027-01-09-2nd-floor-doors-sound-stolen-alternate58",
+    "band": "Sound Stolen & Alternate58",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-09T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -3610,6 +3426,33 @@
     "genre": "Trivia"
   },
   {
+    "id": "duende-3771681",
+    "band": "Open Mic hosted by Tom Stahl",
+    "venue": "Duende",
+    "startsAt": "2027-01-12T18:00:00-05:00",
+    "summary": "Monthly on every second Tuesday",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3771681",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Open Mic"
+  },
+  {
+    "id": "duende-3771682",
+    "band": "Chess @ the Silos",
+    "venue": "Duende",
+    "startsAt": "2027-01-12T18:00:00-05:00",
+    "summary": "Monthly on every second Tuesday Free to enter! Trophy Awarded!",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3771682",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
     "id": "the-caz-starring-buffalo-sings-broadway-y2k-12-jan",
     "band": "Starring Buffalo sings Broadway Y2K - Show 1",
     "venue": "The Caz",
@@ -3648,6 +3491,20 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "duende-3774926",
+    "band": "Taproom Trivia",
+    "venue": "Duende",
+    "startsAt": "2027-01-13T18:00:00-05:00",
+    "summary": "Monthly on every second Wednesday Free to join! Prizes awarded!",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3774926",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Trivia"
   },
   {
     "id": "babeville-bobby-rush-his-band",
@@ -3690,6 +3547,19 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Karaoke"
+  },
+  {
+    "id": "babeville-23328",
+    "band": "Ryan Bell / Nicholas Gordon / Sarah Barry, w Endolphins, Art Lakewood, Eat Your Hair",
+    "venue": "Babeville",
+    "startsAt": "2027-01-14T19:00:00-05:00",
+    "summary": "The 9th Ward · Ryan Bell / Nicholas Gordon / Sarah Barry with Endolphins, Artlakewood, Eat Your Hair live in the 9th Ward",
+    "eventUrl": "https://babevillebuffalo.com/events/23328/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    }
   },
   {
     "id": "mr-goodbar-2027-01-14-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
@@ -3959,6 +3829,137 @@
     "venue": "Duende",
     "startsAt": "2027-01-21T18:00:00-05:00",
     "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643664",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "babeville-sawyer-fredericks",
+    "band": "Sawyer Fredericks",
+    "venue": "Babeville",
+    "startsAt": "2027-01-21T20:00:00-05:00",
+    "summary": "Thursday, January 21, 2027 DSP Shows presents Sawyer Fredericks live at The 9th Ward 7pm Doors, 8pm Show Tickets on sale Fri. 9/25 @10am EST: General Admission Seated $25 advance, $30 day of show, VIP Tickets $40 at TixR.com or in person at the Babeville Box Office M-F 11a-5p…",
+    "eventUrl": "https://babevillebuffalo.com/events/sawyer-fredericks/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-21-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
+    "band": "Open Mic Comedy",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-21T20:00:00-05:00",
+    "summary": "Attic. DJ Mike West on the 1st floor.",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Open Mic"
+  },
+  {
+    "id": "duende-3657181",
+    "band": "Henry's Summer Kitchen",
+    "venue": "Duende",
+    "startsAt": "2027-01-22T18:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3657181",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    }
+  },
+  {
+    "id": "rec-room-dueling-pianos-2027-01-22",
+    "band": "Dueling Pianos",
+    "venue": "Rec Room",
+    "startsAt": "2027-01-22T18:30:00-05:00",
+    "summary": "21 and up",
+    "eventUrl": "https://recroombuffalo.com/tm-event/dueling-pianos-2027-01-22/",
+    "source": {
+      "name": "Rec Room",
+      "kind": "website",
+      "url": "https://recroombuffalo.com/concerts/"
+    },
+    "genre": "Piano"
+  },
+  {
+    "id": "town-ballroom-an-evening-with-donna-the-buffalo-4",
+    "band": "An Evening With Donna The Buffalo",
+    "venue": "Town Ballroom",
+    "startsAt": "2027-01-22T19:00:00-05:00",
+    "eventUrl": "https://townballroom.com/event/an-evening-with-donna-the-buffalo-4/town-ballroom/buffalo-new-york/",
+    "source": {
+      "name": "Town Ballroom",
+      "kind": "website",
+      "url": "https://townballroom.com/events/"
+    }
+  },
+  {
+    "id": "electric-city-tropidelic",
+    "band": "Tropidelic",
+    "venue": "Electric City",
+    "startsAt": "2027-01-22T19:30:00-05:00",
+    "price": "$25–$55",
+    "summary": "A musical lighthouse, shining a resilient light for everyone that has had to pull themselves up by their bootstraps, Tropidelic has arrived on the national stage. Hailing from Cleveland, Ohio, a city rich in character and music history, this six-piece performance powerhouse…",
+    "eventUrl": "https://electriccity.com/events/tropidelic/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    }
+  },
+  {
+    "id": "babeville-the-strictly-hip-january-residency-2027-night-3",
+    "band": "The Strictly Hip: January Residency Night 3",
+    "venue": "Babeville",
+    "startsAt": "2027-01-22T20:00:00-05:00",
+    "summary": "The 9th Ward · The Strictly Hip January Residency 2027 Live in The 9th Ward",
+    "eventUrl": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-3/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Rock"
+  },
+  {
+    "id": "mr-goodbar-2027-01-22-2nd-floor-doors-bird-soup-podcast-live",
+    "band": "Bird Soup Podcast Live",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-22T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-22-1st-floor-uncovered",
+    "band": "UnCovered",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-22T21:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "duende-3719150",
+    "band": "Naryan Padmanabha",
+    "venue": "Duende",
+    "startsAt": "2027-01-23T15:00:00-05:00",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3719150",
     "source": {
       "name": "Duende",
       "kind": "website",
