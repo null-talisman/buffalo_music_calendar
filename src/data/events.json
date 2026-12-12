@@ -338,33 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-10-relentless-moisture-pretty-good-state-university",
-    "band": "Relentless Moisture, Pretty Good State University, Silver Proof",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-10T19:00:00-05:00",
-    "price": "$10 adv / $15 at door",
-    "summary": "HAIL! Fredonia presents · Relentless Moisture has cultivated a devoted following at SUNY Fredonia over the years. Formed in 2022, the four-piece band features Jack Britt (bass), Andrew Springer (drums), Joe Wiegel, and Gordon Hall (vocals, guitar). They’ve since released their…",
-    "eventUrl": "https://www.facebook.com/events/4748906662096056",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "electric-city-jacques-ze-whipper-circus-kid",
-    "band": "Jacques ze Whipper: Circus Kid",
-    "venue": "Electric City",
-    "startsAt": "2026-12-10T20:00:00-05:00",
-    "price": "$25–$45",
-    "eventUrl": "https://electriccity.com/events/jacques-ze-whipper-circus-kid/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    }
-  },
-  {
     "id": "mr-goodbar-2026-12-10-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
     "band": "Open Mic Comedy",
     "venue": "Mr. Goodbar",
@@ -407,33 +380,6 @@
     "genre": "Folk"
   },
   {
-    "id": "nietzsches-willy-jacks-buffalo",
-    "band": "Greg Klyma & The Willy Jacks",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-11T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/willy-jacks-buffalo",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Americana"
-  },
-  {
-    "id": "rec-room-dueling-pianos-4",
-    "band": "Dueling Pianos",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-11T18:30:00-05:00",
-    "summary": "All Ages",
-    "eventUrl": "https://recroombuffalo.com/tm-event/dueling-pianos-4/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    },
-    "genre": "Piano"
-  },
-  {
     "id": "buffalo-iron-works-letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide",
     "band": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
     "venue": "Buffalo Iron Works",
@@ -457,20 +403,6 @@
       "kind": "website",
       "url": "https://townballroom.com/events/"
     }
-  },
-  {
-    "id": "babeville-nikki-timothy-chooi-double",
-    "band": "Nikki & Timothy Chooi: Double",
-    "venue": "Babeville",
-    "startsAt": "2026-12-11T19:30:00-05:00",
-    "summary": "Buffalo Chamber Players presents Nikki & Timothy Chooi: Double live at Asbury Hall December 11",
-    "eventUrl": "https://babevillebuffalo.com/events/nikki-timothy-chooi-double/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    },
-    "genre": "Classical"
   },
   {
     "id": "mohawk-place-2026-12-11-hubris-cemetery-echo-vampiric-crypt",
@@ -538,18 +470,6 @@
       "url": "https://sportsmensbuffalo.com/stages/the-cave/"
     },
     "genre": "Rock"
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2",
-    "band": "Slip Madigan",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-11T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
   },
   {
     "id": "mr-goodbar-2026-12-11-1st-floor-off-the-wall",
@@ -2324,6 +2244,20 @@
     }
   },
   {
+    "id": "the-caz-sing-family-music-movie-pancakes-and-pictures-27-dec",
+    "band": "Sing - Family Music Movie - Pancakes and Pictures: Adults $34.99 Children 12 & under $24.99",
+    "venue": "The Caz",
+    "startsAt": "2026-12-27T12:00:00-05:00",
+    "price": "$24.99–$34.99",
+    "summary": "Doors 11:00 am. Show 12:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/sing-family-music-movie-pancakes-and-pictures-27-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
     "id": "nietzsches-grateful-dans-oct-2026-7y3pm-yyd4m",
     "band": "The Grateful Dans",
     "venue": "Nietzsche's",
@@ -2375,6 +2309,19 @@
       "name": "The Caz",
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
+    "id": "babeville-the-quiet-storm-vol-4",
+    "band": "The Quiet Storm Vol. 4",
+    "venue": "Babeville",
+    "startsAt": "2026-12-27T20:00:00-05:00",
+    "summary": "The 9th Ward · Arthaus Collective presents Quiet Storm Vol 4 live in The 9th Ward December 27 2026",
+    "eventUrl": "https://babevillebuffalo.com/events/the-quiet-storm-vol-4/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
     }
   },
   {
