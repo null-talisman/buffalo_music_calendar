@@ -338,312 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mr-goodbar-2026-12-10-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
-    "band": "Open Mic Comedy",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-10T20:00:00-05:00",
-    "summary": "Attic. DJ Mike West on the 1st floor.",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "bpo-joanns-classical-christmas-2026-12-11",
-    "band": "JoAnn’s Classical Christmas",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-11T10:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]If you love the season’s glow but crave something quieter and more luminous, this concert is your tradition. JoAnn Falletta leads an elegant program with tenor John Riesen and the Buffalo Philharmonic Chorus, shaped for reflection as…",
-    "eventUrl": "https://bpo.org/event/joanns-classical-christmas/2026-12-11/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "duende-3685589",
-    "band": "The Skiffle Minstrels",
-    "venue": "Duende",
-    "startsAt": "2026-12-11T18:00:00-05:00",
-    "summary": "Monthly on every second Friday",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3685589",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "buffalo-iron-works-letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide",
-    "band": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-11T19:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "town-ballroom-willie-nile-and-his-band",
-    "band": "Willie Nile and His Band",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-12-11T19:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/willie-nile-and-his-band/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-11-hubris-cemetery-echo-vampiric-crypt",
-    "band": "Hubris, Cemetery Echo, Vampiric Crypt",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-11T20:00:00-05:00",
-    "price": "$10 (21+) / $15 (18–20)",
-    "summary": "Coming of RAGE Productions presents · Cash only at the door.",
-    "eventUrl": "https://www.facebook.com/events/4538237803112492",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-11-2nd-floor-doors-hard-stop-just-a-girl-advice-for",
-    "band": "Hard Stop, Just a Girl, Advice for Strangers",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-11T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "nietzsches-head-north",
-    "band": "Head North & Have Mercy wsg Superflea",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-11T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/head-north",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "sportsmens-tavern-sue-foley-ga-20-together-for-the-holidays-sportsmens",
-    "band": "Sue Foley/ GA-20 Together for the Holidays",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-12-11T20:00:00-05:00",
-    "summary": "Sportsmens presents Sue Foley/ GA-20 Together for the Holidays Friday, December 11, 2026 8pm General Admission $40.00 + Online fee VIP $90.00 Sue Foley is a multi-award-winning blues guitarist, singer, and songwriter whose latest album,One Guitar Woman: A Tribute to the Female…",
-    "eventUrl": "https://sportsmensbuffalo.com/single/sue-foley-ga-20-together-for-the-holidays-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    },
-    "genre": "Blues"
-  },
-  {
-    "id": "the-cave-old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave",
-    "band": "Old Time Rock n Roll Tribute to The Music of Bob Seger",
-    "venue": "The Cave",
-    "startsAt": "2026-12-11T20:00:00-05:00",
-    "summary": "The Cave presents Old Time Rock n Roll Tribute to The Music of Bob Seger Friday, December 11, 2026 $15.00 + Online Fee 7pm Doors, 8pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    },
-    "genre": "Rock"
-  },
-  {
-    "id": "mr-goodbar-2026-12-11-1st-floor-off-the-wall",
-    "band": "Off The Wall",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-11T21:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "rec-room-live-band-karaoke-90s-rock-and-pop-edition-3",
-    "band": "Live Band Karaoke 90s Rock and Pop Edition",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-11T22:00:00-05:00",
-    "summary": "21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/live-band-karaoke-90s-rock-and-pop-edition-3/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    },
-    "genre": "Karaoke"
-  },
-  {
-    "id": "duende-3722343",
-    "band": "Mimosas & Minuets",
-    "venue": "Duende",
-    "startsAt": "2026-12-12T13:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3722343",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-the-girls-of-grosh-live-1-4pm-early-show",
-    "band": "The Girls of Grosh LIVE 1-4PM! Early Show!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-12T13:00:00-05:00",
-    "summary": "🎄🎸 THE GIRLS OF GROSH TAKE OVER CHRISTKINDLMARKT! Holiday shopping with a little rock & roll? Yes, please. 🤘 Spend the afternoon at the Haus with The Girls of Grosh , featuring Grace Lougen and Megan Brown , bringing their powerhouse sound to Christkindlmarkt! Shop the…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/the-girls-of-grosh-live-1-4pm-early-show/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Rock"
-  },
-  {
-    "id": "duende-3765772",
-    "band": "Photos with Santa",
-    "venue": "Duende",
-    "startsAt": "2026-12-12T13:30:00-05:00",
-    "summary": "Join us on Saturday, December 12th between 1:30-3pm and have your photo taken with Santa! This is a free event!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3765772",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "the-caz-growlers-blues-band-holiday-special-12-dec",
-    "band": "Growlers Blues Band Holiday Special",
-    "venue": "The Caz",
-    "startsAt": "2026-12-12T14:00:00-05:00",
-    "price": "$17.84",
-    "summary": "Doors 1:30 pm. Show 2:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/growlers-blues-band-holiday-special-12-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    },
-    "genre": "Blues"
-  },
-  {
-    "id": "duende-3578147",
-    "band": "Paul Todaro & the Standards",
-    "venue": "Duende",
-    "startsAt": "2026-12-12T15:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3578147",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54-9j9ca",
-    "band": "Celtic Sessions",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-12T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/celtic-sessions-october-yhw2w-ygf54-9j9ca",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "mohawk-place-2026-12-12-jony-james-band",
-    "band": "Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-12T17:00:00-05:00",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band-2026-12-12",
-    "band": "Live German Music with DIE HAUS BAND!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-12T17:30:00-05:00",
-    "summary": "Nothing sounds quite like live German music filling our Haus! Get the full Hofbräuhaus experience with Die Haus Band as they bring authentic Bavarian energy to the stage with two & three-piece performances featuring accordion, clarinet and all the German favorites that keep the…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/2026-12-12/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "German"
-  },
-  {
-    "id": "duende-3760040",
-    "band": "Sam Marabella & his band",
-    "venue": "Duende",
-    "startsAt": "2026-12-12T18:30:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3760040",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "town-ballroom-strummerville-25-a-tribute-to-joe-strummer-and-the-clash",
-    "band": "Strummerville 25: A Tribute to Joe Strummer and The Clash",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-12-12T18:30:00-05:00",
-    "eventUrl": "https://townballroom.com/event/strummerville-25-a-tribute-to-joe-strummer-and-the-clash/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    },
-    "genre": "Tribute"
-  },
-  {
-    "id": "buffalo-iron-works-project-x-mas",
-    "band": "Project X-Mas",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-12T19:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/project-x-mas/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
     "id": "nietzsches-head-north-7wwws",
     "band": "PotusxXx’s Jingle Bell Stupid 2",
     "venue": "Nietzsche's",
@@ -654,20 +348,6 @@
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
     }
-  },
-  {
-    "id": "bpo-joanns-classical-christmas-2026-12-12",
-    "band": "JoAnn’s Classical Christmas",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-12T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]If you love the season’s glow but crave something quieter and more luminous, this concert is your tradition. JoAnn Falletta leads an elegant program with tenor John Riesen and the Buffalo Philharmonic Chorus, shaped for reflection as…",
-    "eventUrl": "https://bpo.org/event/joanns-classical-christmas/2026-12-12/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
   },
   {
     "id": "babeville-musicians-of-buffalo-christmas-rocks-concert-3",
@@ -711,20 +391,6 @@
     }
   },
   {
-    "id": "the-cave-silent-legacy-the-music-of-melissa-etheridge-the-cave",
-    "band": "Silent Legacy The Music of Melissa Etheridge",
-    "venue": "The Cave",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "summary": "The Cave presents Silent Legacy The Music of Melissa Etheridge Saturday, December 12, 2026 $10.00 7pm Doors, 8pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    },
-    "genre": "Tribute"
-  },
-  {
     "id": "the-caz-kurts-back-12-dec",
     "band": "KURTS BACK",
     "venue": "The Caz",
@@ -737,20 +403,6 @@
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
     }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-saturday-dj-late-night-2026-12-12",
-    "band": "Saturday DJ LATE NIGHT!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-12T21:00:00-05:00",
-    "summary": "Join us every Saturday 9PM-Midnight with special DJ Performances!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/saturday-dj-late-night/2026-12-12/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "DJ"
   },
   {
     "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-s8l3m",
@@ -1158,6 +810,19 @@
       "url": "https://www.nietzschesbuffalo.com/events-music"
     },
     "genre": "Folk"
+  },
+  {
+    "id": "the-cave-samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave",
+    "band": "SAMF Holiday Party 2026 w/ John Lombardo, Mary Ramsey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans",
+    "venue": "The Cave",
+    "startsAt": "2026-12-17T08:00:00-05:00",
+    "summary": "The Cave presents SAMF Holiday Party 2026 w/ John Lombardo, Mary Rasey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans 6pm Doors, 7pm Show $20.00 + online fee Benefitting the SAMFoundation Instrument Scholarship Program",
+    "eventUrl": "https://sportsmensbuffalo.com/single/samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave/",
+    "source": {
+      "name": "The Cave",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
+    }
   },
   {
     "id": "bpo-holiday-pops-2026-12-17",
@@ -3040,6 +2705,20 @@
     "genre": "Karaoke"
   },
   {
+    "id": "duende-3781191",
+    "band": "The Skiffle Minstrels",
+    "venue": "Duende",
+    "startsAt": "2027-01-08T18:00:00-05:00",
+    "summary": "Monthly on every second Friday",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3781191",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
+    },
+    "genre": "Folk"
+  },
+  {
     "id": "rec-room-dueling-pianos-5",
     "band": "Dueling Pianos",
     "venue": "Rec Room",
@@ -3052,6 +2731,20 @@
       "url": "https://recroombuffalo.com/concerts/"
     },
     "genre": "Piano"
+  },
+  {
+    "id": "sportsmens-tavern-ten-cent-howl-country-honk-sportsmens",
+    "band": "Ten Cent Howl & Country Honk",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-01-08T19:00:00-05:00",
+    "summary": "Sportsmens presents Ten Cent Howl & Country Honk Friday, January 8, 2027 $15.00 + Online fee 5pm Doors, 7pm Showtime",
+    "eventUrl": "https://sportsmensbuffalo.com/single/ten-cent-howl-country-honk-sportsmens/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    },
+    "genre": "Country"
   },
   {
     "id": "the-caz-honk-committe-08-jan",
@@ -3903,5 +3596,19 @@
       "url": "https://bpo.org/events/"
     },
     "genre": "Classical"
+  },
+  {
+    "id": "mohawk-place-2027-01-25-musicology-trivia",
+    "band": "Musicology Trivia",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-25T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    },
+    "genre": "Trivia"
   }
 ]
