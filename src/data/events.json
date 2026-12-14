@@ -338,192 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "nietzsches-head-north-7wwws",
-    "band": "PotusxXx’s Jingle Bell Stupid 2",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-12T19:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/head-north-7wwws",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "babeville-musicians-of-buffalo-christmas-rocks-concert-3",
-    "band": "Musicians of Buffalo: Christmas Rocks Concert",
-    "venue": "Babeville",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "summary": "Asbury · Musicians of Buffalo Christmas Rocks Concert LIVE in Asbury Hall",
-    "eventUrl": "https://babevillebuffalo.com/events/musicians-of-buffalo-christmas-rocks-concert-3/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-12-new-finch-miranda-rites-lonely-daze",
-    "band": "New Finch, Miranda Rites, Lonely Daze",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "price": "$10",
-    "summary": "New Finch is playing December 12th with the incredible Miranda Rites group. Plus, the show is opening with the FLABBERGASTING Lonely Daze twins who are sure to amaze you. If you enjoy live music and love being TOUCHED by the sweet sounds of alternative, classical, and art rock…",
-    "eventUrl": "https://www.facebook.com/events/935317862998832",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "mr-goodbar-2026-12-12-2nd-floor-doors-evergreen-echoes-night-owls",
-    "band": "Evergreen Echoes & Night Owls",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "the-caz-kurts-back-12-dec",
-    "band": "KURTS BACK",
-    "venue": "The Caz",
-    "startsAt": "2026-12-12T20:00:00-05:00",
-    "price": "$20–$25",
-    "summary": "Doors 6:30 pm. Show 8:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/kurts-back-12-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-s8l3m",
-    "band": "Overhand Sam",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-12T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-s8l3m",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio",
-    "band": "NASHVILLE NORTH TRIO!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-13T11:00:00-05:00",
-    "summary": "The South comes to our Haus with the Nashville North Trio featuring live guitar, fiddle, & vocals for a perfect December Sunday. Grab some lunch, order a Hofbräu bier and enjoy live music while you finish your holiday shopping at our Christkindlmarkt. And don’t forget to visit…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/%f0%9f%8e%bb%f0%9f%8d%b3-sunday-lunch-with-nashville-north-trio/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    }
-  },
-  {
-    "id": "bpo-jingle-bell-jam-1",
-    "band": "Jingle Bell Jam",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-13T12:00:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Make the holidays feel magical and manageable. Jingle Bell Jam combines festive music, holiday decorations, pre-concert activities, and a sing-along into an experience built for families. With Grant O’Brien conducting, the orchestra…",
-    "eventUrl": "https://bpo.org/event/jingle-bell-jam-1/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "buffalo-iron-works-give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease",
-    "band": "Give Her a Fighting Chance Benefit – Help Mary John Fight Wilson’s Disease",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-13T12:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "jack-rabbit-jazz-brunch-with-banjo-juice-jazz-band-4-8tlty",
-    "band": "Jazz Brunch With Banjo Juice Jazz Band",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-13T13:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jazz-brunch-with-banjo-juice-jazz-band-4-8tlty",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-grateful-dans-oct-2026-7y3pm-a6xe5",
-    "band": "The Grateful Dans",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-13T15:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/grateful-dans-oct-2026-7y3pm-a6xe5",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "bpo-jingle-bell-jam-2",
-    "band": "Jingle Bell Jam",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-13T16:00:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Make the holidays feel magical and manageable. Jingle Bell Jam combines festive music, holiday decorations, pre-concert activities, and a sing-along into an experience built for families. With Grant O’Brien conducting, the orchestra…",
-    "eventUrl": "https://bpo.org/event/jingle-bell-jam-2/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "duende-3667666",
-    "band": "The Susan Peters Jazz Band",
-    "venue": "Duende",
-    "startsAt": "2026-12-13T16:00:00-05:00",
-    "summary": "Monthly on every second Sunday featuring members of the Frederick Chopin Singing Society singing traditional Polish Carols",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3667666",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Jazz"
-  },
-  {
-    "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l-apyg9",
-    "band": "Piano Party w Ann Philippone",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-13T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/ann-philippone-oct-2026-7z6jb-ybx2l-apyg9",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Piano"
-  },
-  {
     "id": "duende-3707920",
     "band": "Bills V Packers",
     "venue": "Duende",
@@ -957,12 +771,12 @@
     }
   },
   {
-    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band-2026-12-18",
+    "id": "hofbrauhaus-buffalo-live-german-music-with-our-die-haus-band",
     "band": "Live German Music with DIE HAUS BAND!",
     "venue": "Hofbräuhaus Buffalo",
     "startsAt": "2026-12-18T16:30:00-05:00",
-    "summary": "Nothing sounds quite like live German music filling our Haus! Get the full Hofbräuhaus experience with Die Haus Band as they bring authentic Bavarian energy to the stage with two & three-piece performances featuring accordion, clarinet and all the German favorites that keep the…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/2026-12-18/",
+    "summary": "Experience the energy of the Die Haus Band with accordion, clarinet & German favs that keep the bier flowing, hands clapping & Haus singing. While you’re here, sip on some Gluhwein or hot cocoa and be sure to shop our Christkindlmarkt for last minute holiday gifts. For dinner…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-our-die-haus-band/",
     "source": {
       "name": "Hofbräuhaus Buffalo",
       "kind": "website",
@@ -1139,6 +953,20 @@
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     },
     "genre": "Classical"
+  },
+  {
+    "id": "hofbrauhaus-buffalo-live-music-by-maria-sebastian",
+    "band": "Live Music by Maria Sebastian",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2026-12-19T13:00:00-05:00",
+    "summary": "Singer/songwriter, Maria Sebastian, plays live at our Haus performing music from folk and rock to classic country and Americana as well as some of her originals. Maria was inducted into the Buffalo Music Hall of Fame in 2021 and opened for many national bands including the…",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-music-by-maria-sebastian/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "Folk"
   },
   {
     "id": "the-caz-bello-voice-a-choired-taste-adult-group-bella-s-group-and-teens-adults-19-dec",
@@ -1909,6 +1737,20 @@
     }
   },
   {
+    "id": "hofbrauhaus-buffalo-brunch-with-the-die-haus-band",
+    "band": "Brunch with the Die Haus Band",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2026-12-27T11:00:00-05:00",
+    "summary": "Come visit us for Brunch and listen to the energetic Die Haus Band as they play your German favorites!",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/brunch-with-the-die-haus-band/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "German"
+  },
+  {
     "id": "the-caz-sing-family-music-movie-pancakes-and-pictures-27-dec",
     "band": "Sing - Family Music Movie - Pancakes and Pictures: Adults $34.99 Children 12 & under $24.99",
     "venue": "The Caz",
@@ -2559,6 +2401,18 @@
     }
   },
   {
+    "id": "hofbrauhaus-buffalo-live-music-with-river-dogs",
+    "band": "Live Music with RIVER DOGS",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2027-01-02T21:00:00-05:00",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-music-with-river-dogs/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    }
+  },
+  {
     "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s-abzbd-6gktm",
     "band": "the allen degenerates",
     "venue": "Jack Rabbit",
@@ -2802,8 +2656,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-08-2nd-floor-doors-jagged-little-bills",
-    "band": "Jagged Little Bills",
+    "id": "mr-goodbar-2027-01-08-2nd-floor-doors-jagged-little-bills-mad-max-the-",
+    "band": "Jagged Little Bills & Mad Max & The Maniacs",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-08T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -2917,6 +2771,20 @@
       "name": "Jack Rabbit",
       "kind": "website",
       "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Jazz"
+  },
+  {
+    "id": "duende-3785969",
+    "band": "The Susan Peters Jazz Band",
+    "venue": "Duende",
+    "startsAt": "2027-01-10T16:00:00-05:00",
+    "summary": "Monthly on every second Sunday featuring members of the Frederick Chopin Singing Society singing traditional Polish Carols",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3785969",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     },
     "genre": "Jazz"
   },
@@ -3610,5 +3478,58 @@
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "kleinhans-buffalo-chamber-music-society-quatuor-diotima",
+    "band": "Buffalo Chamber Music Society: Quatuor Diotima",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-26T19:30:00-05:00",
+    "summary": "About Quatuor Diotima Formed 30 years ago by students at the Paris Conservatory, Quatuor Diotima has acquired a reputation for working with composers to bring new works into the string quartet repertory. — To purchase tickets to Buffalo Chamber Music Society: Quatuor Diotima,…",
+    "eventUrl": "https://kleinhansbuffalo.org/event/buffalo-chamber-music-society-quatuor-diotima/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://kleinhansbuffalo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "buffalo-iron-works-boys-go-to-jupiter-w-thesaurus-rex",
+    "band": "Boys Go To Jupiter w/ Thesaurus Rex",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-01-26T20:00:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-26-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-26T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-26-1st-floor-rotating-djs",
+    "band": "Rotating DJs",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-26T22:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
   }
 ]
