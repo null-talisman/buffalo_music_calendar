@@ -338,32 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "rec-room-blitzkid-modern-hel-tour-2026",
-    "band": "BLITZKID: Modern Hel Tour 2026",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-15T20:00:00-05:00",
-    "summary": "With BLITZKID, The Mausoleums. 16 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/blitzkid-modern-hel-tour-2026/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-15-the-damone-jackson-outcome",
-    "band": "The Damone Jackson Outcome",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-15T21:00:00-05:00",
-    "price": "$10",
-    "eventUrl": "https://www.facebook.com/events/1759520911981802/1759521011981792",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
     "id": "mr-goodbar-2026-12-15-1st-floor-rotating-djs",
     "band": "Rotating DJs",
     "venue": "Mr. Goodbar",
@@ -375,19 +349,6 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
-  },
-  {
-    "id": "nietzsches-the-stripteasers-buffalo-october-klr6k-x32e2-l8nwp",
-    "band": "The Stripteasers Bar-Top Burlesque",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-15T22:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/the-stripteasers-buffalo-october-klr6k-x32e2-l8nwp",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Burlesque"
   },
   {
     "id": "nietzsches-greg-klyma-wed-2-jczge",
@@ -589,7 +550,7 @@
   },
   {
     "id": "buffalo-iron-works-ripe",
-    "band": "Ripe w/ The Sideways",
+    "band": "Ripe w/ The Sideways – SOLD OUT",
     "venue": "Buffalo Iron Works",
     "startsAt": "2026-12-17T20:00:00-05:00",
     "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
@@ -767,7 +728,7 @@
     "venue": "Mohawk Place",
     "startsAt": "2026-12-18T20:00:00-05:00",
     "price": "$10 adv / $15 at door",
-    "summary": "The Glam Vamps, Adelaide, Pretty Good State University, and Brass Pro and the Waterfront Revivalists.",
+    "summary": "The Glam Vamps, Adelaide, Pretty Good State University, and Brass Pro.",
     "eventUrl": "https://www.facebook.com/events/1682480203518488",
     "source": {
       "name": "Mohawk Place",
@@ -1402,11 +1363,12 @@
   },
   {
     "id": "mohawk-place-2026-12-24-gothic-christmas-with-dj-cainite",
-    "band": "Gothic Christmas with DJ CAINITE",
+    "band": "Gothic Christmas with DJ Cainite",
     "venue": "Mohawk Place",
     "startsAt": "2026-12-24T19:00:00-05:00",
     "price": "$10",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "summary": "Join us on X-Mas Eve for a night of dancing, blood-drinking, and merry-making. Cause who says you can’t enjoy the yuletide season with some goth rock, deathrock, and darkwave?",
+    "eventUrl": "https://www.facebook.com/events/2309388936682830",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -1547,7 +1509,8 @@
     "venue": "Mohawk Place",
     "startsAt": "2026-12-26T20:00:00-05:00",
     "price": "$15 adv",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "summary": "An evening of David Bowie songs performed by local band Stoneflower, featuring Geno McManus, Nick Gonzales, Scott Molloy & Brandon Delmont.",
+    "eventUrl": "https://www.facebook.com/events/2507221729803441",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -1702,6 +1665,18 @@
     "genre": "Jazz"
   },
   {
+    "id": "mohawk-place-2026-12-28-early-show-rod-horning-project-reunion-show",
+    "band": "Early Show: Rod Horning Project reunion show",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-28T16:00:00-05:00",
+    "eventUrl": "https://www.facebook.com/events/2668394540261148",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "nietzsches-tom-robert-buffalo-october-lr2aw",
     "band": "Tom Robert & the Mystics",
     "venue": "Nietzsche's",
@@ -1714,25 +1689,11 @@
     }
   },
   {
-    "id": "mohawk-place-2026-12-28-early-show-rod-horning-project",
-    "band": "Early Show: Rod Horning Project",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-28T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
     "id": "mohawk-place-2026-12-28-musicology-trivia",
     "band": "Musicology Trivia",
     "venue": "Mohawk Place",
-    "startsAt": "2026-12-28T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "startsAt": "2026-12-28T19:00:00-05:00",
+    "eventUrl": "https://www.facebook.com/share/1Ebdz5Gg84/",
     "source": {
       "name": "Mohawk Place",
       "kind": "website",
@@ -1790,6 +1751,19 @@
       "name": "The Caz",
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
+    "id": "mohawk-place-2026-12-29-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-29T21:00:00-05:00",
+    "price": "$10",
+    "eventUrl": "https://www.facebook.com/events/1073766038352940/1073766061686271",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -1898,6 +1872,20 @@
     "genre": "Open Mic"
   },
   {
+    "id": "mohawk-place-2026-12-30-hall-of-fame-masters-series-george-puleo",
+    "band": "Hall of Fame Masters Series: George Puleo",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-30T19:00:00-05:00",
+    "price": "$10",
+    "summary": "Celebrate Buffalo guitar legend George Puleo with a Q&A and a full-band concert featuring Ed Croft (bass), Harry Graser (keys), Damone Jackson (drums), and Jackson Edwards (bass). Expect improv jams and behind-the-scenes stories from the local music scene.",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb-d5ms4-7js6t",
     "band": "Wednesday Night Trivia in the Piano Room",
     "venue": "Jack Rabbit",
@@ -1909,19 +1897,6 @@
       "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     },
     "genre": "Trivia"
-  },
-  {
-    "id": "mohawk-place-2026-12-30-hall-of-fame-masters-series-george-puleo",
-    "band": "Hall of Fame Masters Series: George Puleo",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-30T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
   },
   {
     "id": "mr-goodbar-2026-12-30-attic-and-1st-floor-karaoke-and-rotating-live-mu",
@@ -1950,6 +1925,20 @@
     }
   },
   {
+    "id": "mohawk-place-2026-12-31-early-show-starjuice-disorderly-house-brutal-lla",
+    "band": "Early Show: Starjuice, Disorderly House, Brutal Llama",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-31T18:00:00-05:00",
+    "price": "$10",
+    "summary": "Join us on NYE as Starjuice return to the stage playing some of their crowd favorites from their discography in this special reunion show!",
+    "eventUrl": "https://www.facebook.com/events/1042659928884989",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "nietzsches-sitar-jams-5fjh9-ymb97",
     "band": "TBA",
     "venue": "Nietzsche's",
@@ -1973,32 +1962,6 @@
       "name": "The Caz",
       "kind": "website",
       "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-31-early-show-starjuice-disorderly-house-brutal-lla",
-    "band": "Early Show: Starjuice, Disorderly House, Brutal Llama",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-31T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-31-ulock-broken-yoyo-alexx-b2b-kyle-moody-guzzo",
-    "band": "ULock, Broken YoYo, Alexx b2b Kyle Moody, Guzzo",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-31T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2090,6 +2053,20 @@
     }
   },
   {
+    "id": "mohawk-place-2026-12-31-ulock-broken-yoyo-alexx-b2b-kyle-moody-guzzo",
+    "band": "ULock, Broken YoYo, Alexx b2b Kyle Moody, Guzzo",
+    "venue": "Mohawk Place",
+    "startsAt": "2026-12-31T21:00:00-05:00",
+    "price": "$10",
+    "summary": "DNGR presents",
+    "eventUrl": "https://www.facebook.com/events/2148971439086601",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "rec-room-new-years-eve",
     "band": "New Year’s Eve",
     "venue": "Rec Room",
@@ -2143,6 +2120,20 @@
     }
   },
   {
+    "id": "mohawk-place-2027-01-01-dot-dot-curve-lil-reigndrop-samii-sykes-xdwild-m",
+    "band": "Dot Dot Curve, Lil Reigndrop, Samii Sykes, XDWILD, Mark The Aquarius, Brother Nature & Joe Clout",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-01T18:00:00-05:00",
+    "price": "$15–$20",
+    "summary": "Photo City Presents · We’re kicking off 2027 with some MySpace-era nostalgia as Dot Dot Curve takes over Mohawk Place on Friday, January 1st!",
+    "eventUrl": "https://www.facebook.com/events/2201806963878072",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "buffalo-iron-works-smells-like-dave-grohl-90s-new-years-party",
     "band": "Smells Like Dave Grohl – 90s New Years Party",
     "venue": "Buffalo Iron Works",
@@ -2153,19 +2144,6 @@
       "name": "Buffalo Iron Works",
       "kind": "website",
       "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "mohawk-place-2027-01-01-dot-dot-curve-lil-reigndrop-samii-sykes-xdwild",
-    "band": "Dot Dot Curve, Lil Reigndrop, Samii Sykes, XDWILD",
-    "venue": "Mohawk Place",
-    "startsAt": "2027-01-01T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2207,6 +2185,18 @@
     }
   },
   {
+    "id": "mohawk-place-2027-01-02-jony-james-band",
+    "band": "Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-02T17:00:00-05:00",
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
     "id": "town-ballroom-king-buffalo-handsome-jack-3",
     "band": "King Buffalo & Handsome Jack",
     "venue": "Town Ballroom",
@@ -2216,32 +2206,6 @@
       "name": "Town Ballroom",
       "kind": "website",
       "url": "https://townballroom.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2027-01-02-dngr-presents-rafeeki-mikayli-and-sus-b2b-sour",
-    "band": "DNGR presents: Rafeeki, Mikayli and SuS. B2B Sour",
-    "venue": "Mohawk Place",
-    "startsAt": "2027-01-02T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mohawk-place-2027-01-02-early-show-jony-james-band",
-    "band": "Early Show: Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2027-01-02T20:00:00-05:00",
-    "timeTbd": true,
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2292,6 +2256,20 @@
       "name": "Jack Rabbit",
       "kind": "website",
       "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-02-rafeeki-mikayli-and-sus-b2b-sour",
+    "band": "Rafeeki, Mikayli and SuS. B2B Sour",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-02T21:00:00-05:00",
+    "price": "$10",
+    "summary": "DNGR presents",
+    "eventUrl": "https://www.facebook.com/events/2198549880776116",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
     }
   },
   {
@@ -2593,7 +2571,7 @@
   },
   {
     "id": "mohawk-place-2027-01-09-david-bowie-tribute-the-heavy-eddys-cowboy-vampi",
-    "band": "David Bowie Tribute: The Heavy Eddys, Cowboy Vampires, Wild Honey, Dutch Rocket, Sasha Fleet, Alien Static and more**",
+    "band": "David Bowie Tribute: The Heavy Eddys, Cowboy Vampires, Wild Honey, Dutch Rocket, Sasha Fleet, Alien Static and more",
     "venue": "Mohawk Place",
     "startsAt": "2027-01-09T20:00:00-05:00",
     "timeTbd": true,
