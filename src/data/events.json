@@ -338,58 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-14-musicology-trivia",
-    "band": "Musicology Trivia",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-14T19:00:00-05:00",
-    "eventUrl": "https://www.facebook.com/share/1Ebdz5Gg84/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "Trivia"
-  },
-  {
-    "id": "nietzsches-steam-donkeys-nietzsches-buffalo-october-9lc3j-899xa-n2frl",
-    "band": "The Steam Donkeys",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-15T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/steam-donkeys-nietzsches-buffalo-october-9lc3j-899xa-n2frl",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Country"
-  },
-  {
-    "id": "jack-rabbit-8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft",
-    "band": "Grace Lougen and Friends",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-15T19:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/8pwp6b9n4arybhf-t6g5c-m2t6a-k6r8g-zard9-9dajm-httnb-4eh4e-yxb49-5cfp9-3nzm3-h3dft",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "kleinhans-buffalo-chamber-music-society-yca-on-tour",
-    "band": "Buffalo Chamber Music Society: YCA On Tour",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-15T19:30:00-05:00",
-    "summary": "About YCA On Tour: Young Concert Artists, the concert management company that has discovered some of the greatest musicians of the past 65 years, has assembled a piano trio of outstanding young musicians for a national tour. — Program Repertoire : Haydn – “Gypsy” Trio in G…",
-    "eventUrl": "https://kleinhansbuffalo.org/event/buffalo-chamber-music-society-yca-on-tour/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://kleinhansbuffalo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
     "id": "rec-room-blitzkid-modern-hel-tour-2026",
     "band": "BLITZKID: Modern Hel Tour 2026",
     "venue": "Rec Room",
@@ -414,19 +362,6 @@
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
     }
-  },
-  {
-    "id": "nietzsches-rust-belt-comedy-nietzsches-buffalo-october-3s2pe-bs3pd-enm5j",
-    "band": "Rust Belt Comedy Showcase",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-15T21:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/rust-belt-comedy-nietzsches-buffalo-october-3s2pe-bs3pd-enm5j",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Comedy"
   },
   {
     "id": "mr-goodbar-2026-12-15-1st-floor-rotating-djs",
@@ -477,6 +412,19 @@
       "name": "Nietzsche's",
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "duende-3790231",
+    "band": "Artemis X",
+    "venue": "Duende",
+    "startsAt": "2026-12-16T18:30:00-05:00",
+    "summary": "Singing Holiday Favorites!",
+    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3790231",
+    "source": {
+      "name": "Duende",
+      "kind": "website",
+      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
   },
   {
@@ -1674,20 +1622,6 @@
     "genre": "German"
   },
   {
-    "id": "the-caz-sing-family-music-movie-pancakes-and-pictures-27-dec",
-    "band": "Sing - Family Music Movie - Pancakes and Pictures: Adults $34.99 Children 12 & under $24.99",
-    "venue": "The Caz",
-    "startsAt": "2026-12-27T12:00:00-05:00",
-    "price": "$24.99–$34.99",
-    "summary": "Doors 11:00 am. Show 12:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/sing-family-music-movie-pancakes-and-pictures-27-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
     "id": "nietzsches-grateful-dans-oct-2026-7y3pm-yyd4m",
     "band": "The Grateful Dans",
     "venue": "Nietzsche's",
@@ -2156,6 +2090,19 @@
     }
   },
   {
+    "id": "rec-room-new-years-eve",
+    "band": "New Year’s Eve",
+    "venue": "Rec Room",
+    "startsAt": "2026-12-31T21:00:00-05:00",
+    "summary": "With Biacco. 21 and up",
+    "eventUrl": "https://recroombuffalo.com/tm-event/new-years-eve/",
+    "source": {
+      "name": "Rec Room",
+      "kind": "website",
+      "url": "https://recroombuffalo.com/concerts/"
+    }
+  },
+  {
     "id": "electric-city-yung-bleu-danileigh",
     "band": "Yung Bleu & Danileigh",
     "venue": "Electric City",
@@ -2373,12 +2320,12 @@
     }
   },
   {
-    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03-2",
+    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03",
     "band": "Buffalo Bills Viewing Party",
     "venue": "Rec Room",
     "startsAt": "2027-01-03T13:00:00-05:00",
     "summary": "With Buffalo Bills. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03-2/",
+    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03/",
     "source": {
       "name": "Rec Room",
       "kind": "website",
@@ -2410,6 +2357,19 @@
       "name": "Mr. Goodbar",
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "babeville-the-mid-week-vibe-part-l",
+    "band": "The Mid-Week Vibe part L",
+    "venue": "Babeville",
+    "startsAt": "2027-01-06T20:00:00-05:00",
+    "summary": "The 9th Ward · Holton & Powell Entertainment present The Mid Week Vibe live in The 9th Ward January 6 2027",
+    "eventUrl": "https://babevillebuffalo.com/events/the-mid-week-vibe-part-l/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
     }
   },
   {
@@ -2908,7 +2868,7 @@
     "band": "Dvořák Violin Concerto",
     "venue": "Kleinhans Music Hall",
     "startsAt": "2027-01-15T10:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]**Single tickets for the 2026-27 season go on sale Saturday, July 11.** Valentina Peleggi, conductor Bella Hristova, violin DVO ŘÁ K Violin Concerto DVOŘÁK Symphony No. 5 Dvořák’s Violin Concerto combines lyrical warmth with quicksilver…",
+    "summary": "[vc_row][vc_column][vc_column_text css=””] Valentina Peleggi, conductor Bella Hristova, violin DVOŘÁK Concerto in A minor for Violin and Orchestra, Opus 53 I. Allegro, ma non troppo II. Adagio, ma non troppo III. Finale: Allegro giocoso, ma non troppo INTERMISSION DVOŘÁK…",
     "eventUrl": "https://bpo.org/event/dvorak-violin-concerto/2027-01-15/",
     "source": {
       "name": "Kleinhans Music Hall",
@@ -3026,7 +2986,7 @@
     "band": "Dvořák Violin Concerto",
     "venue": "Kleinhans Music Hall",
     "startsAt": "2027-01-16T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]**Single tickets for the 2026-27 season go on sale Saturday, July 11.** Valentina Peleggi, conductor Bella Hristova, violin DVO ŘÁ K Violin Concerto DVOŘÁK Symphony No. 5 Dvořák’s Violin Concerto combines lyrical warmth with quicksilver…",
+    "summary": "[vc_row][vc_column][vc_column_text css=””] Valentina Peleggi, conductor Bella Hristova, violin DVOŘÁK Concerto in A minor for Violin and Orchestra, Opus 53 I. Allegro, ma non troppo II. Adagio, ma non troppo III. Finale: Allegro giocoso, ma non troppo INTERMISSION DVOŘÁK…",
     "eventUrl": "https://bpo.org/event/dvorak-violin-concerto/2027-01-16/",
     "source": {
       "name": "Kleinhans Music Hall",
@@ -3355,7 +3315,7 @@
     "band": "Mozart + Melissa White",
     "venue": "Kleinhans Music Hall",
     "startsAt": "2027-01-23T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””] Dane Lam, conductor Melissa White, violin J. STRAUSS On the Beautiful Blue Danube MOZART Violin Concerto No. 4 MAHLER Symphony No. 10 MOZART Symphony No. 25 This concert moves through elegance, wit, and searching intensity. Dane Lam…",
+    "summary": "[vc_row][vc_column][vc_column_text css=””] Dane Lam, conductor Melissa White, violin J. STRAUSS On the Beautiful Blue Danube, Waltzes, Opus 314 MOZART Concerto No. 4 in D major for Violin and Orchestra, K. 218 I. Allegro II. Andante cantabile III. Rondeau: Andante grazioso –…",
     "eventUrl": "https://bpo.org/event/mozart-melissa-white/2027-01-23/",
     "source": {
       "name": "Kleinhans Music Hall",
@@ -3436,7 +3396,7 @@
     "band": "Mozart + Melissa White",
     "venue": "Kleinhans Music Hall",
     "startsAt": "2027-01-24T14:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””] Dane Lam, conductor Melissa White, violin J. STRAUSS On the Beautiful Blue Danube MOZART Violin Concerto No. 4 MAHLER Symphony No. 10 MOZART Symphony No. 25 This concert moves through elegance, wit, and searching intensity. Dane Lam…",
+    "summary": "[vc_row][vc_column][vc_column_text css=””] Dane Lam, conductor Melissa White, violin J. STRAUSS On the Beautiful Blue Danube, Waltzes, Opus 314 MOZART Concerto No. 4 in D major for Violin and Orchestra, K. 218 I. Allegro II. Andante cantabile III. Rondeau: Andante grazioso –…",
     "eventUrl": "https://bpo.org/event/mozart-melissa-white/2027-01-24/",
     "source": {
       "name": "Kleinhans Music Hall",
@@ -3549,5 +3509,60 @@
       "kind": "website",
       "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
     }
+  },
+  {
+    "id": "electric-city-adam-carolla",
+    "band": "Adam Carolla",
+    "venue": "Electric City",
+    "startsAt": "2027-01-28T20:00:00-05:00",
+    "price": "$24–$54",
+    "summary": "Adam Carolla is a multifaceted entertainer known for his work as a comedian, actor, and radio personality. He is the host of The Adam Carolla Show, which holds the Guinness World Record for the “most downloaded podcast.” Launched in February 2009, the podcast has grown to…",
+    "eventUrl": "https://electriccity.com/events/adam-carolla/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    },
+    "genre": "Comedy"
+  },
+  {
+    "id": "mr-goodbar-2027-01-28-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
+    "band": "Open Mic Comedy",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-28T20:00:00-05:00",
+    "summary": "Attic. DJ Mike West on the 1st floor.",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Open Mic"
+  },
+  {
+    "id": "town-ballroom-zingara-the-aliens-are-making-sounds-tour",
+    "band": "ZINGARA: The Aliens Are Making Sounds Tour",
+    "venue": "Town Ballroom",
+    "startsAt": "2027-01-28T20:00:00-05:00",
+    "eventUrl": "https://townballroom.com/event/zingara-the-aliens-are-making-sounds-tour/town-ballroom/buffalo-new-york/",
+    "source": {
+      "name": "Town Ballroom",
+      "kind": "website",
+      "url": "https://townballroom.com/events/"
+    }
+  },
+  {
+    "id": "bpo-bugs-bunny-at-the-symphony-2027-01-29",
+    "band": "Bugs Bunny at the Symphony",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-29T10:30:00-05:00",
+    "summary": "George Daugherty, conductor Celebrate the world’s most popular rabbit as “Bugs Bunny at the Symphony” projects 17 classic Looney Tunes on the big screen while the BPO, conducted by George Daugherty, performs the iconic original scores LIVE. Composed by Carl Stalling, and…",
+    "eventUrl": "https://bpo.org/event/bugs-bunny-at-the-symphony/2027-01-29/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://bpo.org/events/"
+    },
+    "genre": "Classical"
   }
 ]
