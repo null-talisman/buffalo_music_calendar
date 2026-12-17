@@ -338,84 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mr-goodbar-2026-12-15-1st-floor-rotating-djs",
-    "band": "Rotating DJs",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-15T22:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "nietzsches-greg-klyma-wed-2-jczge",
-    "band": "Greg Klyma",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-16T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/greg-klyma-wed-2-jczge",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Americana"
-  },
-  {
-    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf",
-    "band": "Elliot Schwartzman",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-16T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "duende-3790231",
-    "band": "Artemis X",
-    "venue": "Duende",
-    "startsAt": "2026-12-16T18:30:00-05:00",
-    "summary": "Singing Holiday Favorites!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3790231",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-open-mic-wing-night-2026-12-16",
-    "band": "Open Mic + Wing Night",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-16T19:00:00-05:00",
-    "summary": "Great at singing?! Let’s hear it! LOVE wings?! We got ’em! Open Mic Night + Wing Night with Michael Hund… See you there!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-wing-night/2026-12-16/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "rec-room-pig-pen",
-    "band": "Pig Pen",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-16T19:00:00-05:00",
-    "summary": "With Spaced, Corrosives, Steel Bashers. 16 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/pig-pen/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    }
-  },
-  {
     "id": "the-caz-greg-klyma-16-dec",
     "band": "GREG KLYMA",
     "venue": "The Caz",
@@ -431,19 +353,6 @@
     "genre": "Americana"
   },
   {
-    "id": "jack-rabbit-5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb",
-    "band": "Wednesday Night Trivia in the Piano Room",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-16T19:30:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/5fswusemxrs1vudy31vsnqdy6zs5bx-p8mwt-f8eb2-47md8-78dra-s34wf-lbram-6kz47-3hryb",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    },
-    "genre": "Trivia"
-  },
-  {
     "id": "mr-goodbar-2026-12-16-attic-and-1st-floor-karaoke-and-rotating-live-mu",
     "band": "Karaoke and rotating Live Music",
     "venue": "Mr. Goodbar",
@@ -456,19 +365,6 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Karaoke"
-  },
-  {
-    "id": "nietzsches-wednesdays-nietzsches-g7mj9-9elmf-tfdc5",
-    "band": "Tyler Westcott Band",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-16T21:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/wednesdays-nietzsches-g7mj9-9elmf-tfdc5",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
   },
   {
     "id": "the-cave-samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave",
@@ -3051,6 +2947,19 @@
     }
   },
   {
+    "id": "kleinhans-martin-luther-king-jr-celebration-2",
+    "band": "Martin Luther King, Jr. Celebration",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-17T16:30:00-05:00",
+    "summary": "Please join us as we celebrate Martin Luther King, Jr, this event is free and open to the public!",
+    "eventUrl": "https://kleinhansbuffalo.org/event/martin-luther-king-jr-celebration-2/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://kleinhansbuffalo.org/events/"
+    }
+  },
+  {
     "id": "sportsmens-tavern-messer-chups-nicky-diamonds-sportsmens",
     "band": "Messer Chups! & Nicky Diamonds",
     "venue": "Sportsmen's Tavern",
@@ -3542,5 +3451,89 @@
       "url": "https://bpo.org/events/"
     },
     "genre": "Classical"
+  },
+  {
+    "id": "babeville-the-strictly-hip-january-residency-2027-night-4",
+    "band": "The Strictly Hip: January Residency Night 4",
+    "venue": "Babeville",
+    "startsAt": "2027-01-29T20:00:00-05:00",
+    "summary": "The 9th Ward · The Strictly Hip January Residency 2027 Live in The 9th Ward",
+    "eventUrl": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-4/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Rock"
+  },
+  {
+    "id": "buffalo-iron-works-cruel-summer-a-live-band-tribute-to-taylor-swift-2",
+    "band": "Cruel Summer: A Live Band Tribute to Taylor Swift",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-01-29T20:00:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    },
+    "genre": "Tribute"
+  },
+  {
+    "id": "electric-city-s16-presents-queens-of-hip-hop",
+    "band": "S16 Presents: Queens of Hip Hop",
+    "venue": "Electric City",
+    "startsAt": "2027-01-29T20:30:00-05:00",
+    "price": "$15–$40",
+    "summary": "In order to purchase tickets, please click on the section you would like to purchase in. Doors: 8PM Show: 8:30PM This even is 18+ only. Valid physical ID is required for entry. BUFFALO BADDIES, this one is for you! A high-energy dance party celebrating the women of hip hop. All…",
+    "eventUrl": "https://electriccity.com/events/s16-presents-queens-of-hip-hop/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    },
+    "genre": "Hip-Hop"
+  },
+  {
+    "id": "mr-goodbar-2027-01-29-1st-floor-slow-animals",
+    "band": "Slow Animals",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-29T21:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "electric-city-80s-day-disco",
+    "band": "80’s Day Disco",
+    "venue": "Electric City",
+    "startsAt": "2027-01-30T15:00:00-05:00",
+    "price": "$20–$40",
+    "summary": "80’s Day Disco brings the vibrant energy of the 1980s to life with their infectious disco beats and electrifying performances. Known for their dynamic stage presence, this group captures the essence of the disco era, inviting audiences to dance and celebrate the iconic sounds…",
+    "eventUrl": "https://electriccity.com/events/80s-day-disco/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    }
+  },
+  {
+    "id": "rec-room-home-by-10-a-dance-party-for-adults",
+    "band": "Home By 10 – A Dance Party For Adults",
+    "venue": "Rec Room",
+    "startsAt": "2027-01-30T18:00:00-05:00",
+    "summary": "With Home By 10 - A Dance Party For Adults. 21 and up",
+    "eventUrl": "https://recroombuffalo.com/tm-event/home-by-10-a-dance-party-for-adults/",
+    "source": {
+      "name": "Rec Room",
+      "kind": "website",
+      "url": "https://recroombuffalo.com/concerts/"
+    },
+    "genre": "DJ"
   }
 ]
