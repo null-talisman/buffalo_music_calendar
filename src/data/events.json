@@ -338,99 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "the-caz-greg-klyma-16-dec",
-    "band": "GREG KLYMA",
-    "venue": "The Caz",
-    "startsAt": "2026-12-16T19:00:00-05:00",
-    "price": "$12",
-    "summary": "Doors 5:30 pm. Show 7:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/greg-klyma-16-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    },
-    "genre": "Americana"
-  },
-  {
-    "id": "mr-goodbar-2026-12-16-attic-and-1st-floor-karaoke-and-rotating-live-mu",
-    "band": "Karaoke and rotating Live Music",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-16T21:00:00-05:00",
-    "summary": "Attic and 1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Karaoke"
-  },
-  {
-    "id": "the-cave-samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave",
-    "band": "SAMF Holiday Party 2026 w/ John Lombardo, Mary Ramsey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans",
-    "venue": "The Cave",
-    "startsAt": "2026-12-17T08:00:00-05:00",
-    "summary": "The Cave presents SAMF Holiday Party 2026 w/ John Lombardo, Mary Rasey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans 6pm Doors, 7pm Show $20.00 + online fee Benefitting the SAMFoundation Instrument Scholarship Program",
-    "eventUrl": "https://sportsmensbuffalo.com/single/samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    }
-  },
-  {
-    "id": "bpo-holiday-pops-2026-12-17",
-    "band": "Holiday Pops",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-17T10:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Holiday Pops is Buffalo’s most cherished seasonal tradition for a reason. It is pure shared joy. Under Ron Spigelman, the BPO fills Kleinhans with familiar favorites, fresh surprises, and the warmth you feel the moment you walk into the…",
-    "eventUrl": "https://bpo.org/event/holiday-pops/2026-12-17/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "duende-3643468",
-    "band": "Sue Kincaid & Grace Lougen",
-    "venue": "Duende",
-    "startsAt": "2026-12-17T18:00:00-05:00",
-    "summary": "with Special Guest George Paleo on guitar!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643468",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "nietzsches-sitar-jams",
-    "band": "Naryan Padmanabha Sitar Jams",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-17T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "nietzsches-sitar-jams-5fjh9",
-    "band": "TBA",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-17T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
     "id": "mohawk-place-2026-12-17-evergreen-echoes-expert-witness-crimson-cactus",
     "band": "Evergreen Echoes, Expert Witness, Crimson Cactus",
     "venue": "Mohawk Place",
@@ -442,19 +349,6 @@
       "name": "Mohawk Place",
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "buffalo-iron-works-ripe",
-    "band": "Ripe w/ The Sideways – SOLD OUT",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-17T20:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/ripe/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
     }
   },
   {
@@ -470,19 +364,6 @@
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     },
     "genre": "Open Mic"
-  },
-  {
-    "id": "jack-rabbit-kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h",
-    "band": "Kitty Karaoke",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-17T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/kitty-karaoke-752c2-xr86j-p74mz-ltw63-chtrr-44lrm-ny67h-k227h",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    },
-    "genre": "Karaoke"
   },
   {
     "id": "bpo-holiday-pops-2026-12-18",
@@ -844,7 +725,7 @@
   },
   {
     "id": "nietzsches-tba-bills-game",
-    "band": "TBA",
+    "band": "Bills, Beers, BBQ, and Bellanti",
     "venue": "Nietzsche's",
     "startsAt": "2026-12-19T20:00:00-05:00",
     "eventUrl": "https://www.nietzschesbuffalo.com/events-music/tba-bills-game",
@@ -859,6 +740,7 @@
     "band": "Bears V Bills",
     "venue": "Duende",
     "startsAt": "2026-12-19T20:20:00-05:00",
+    "summary": "Join us in the Watu Cantina for the game!",
     "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3707921",
     "source": {
       "name": "Duende",
@@ -977,6 +859,7 @@
     "band": "A Charlie Brown Christmas: Show #2",
     "venue": "Duende",
     "startsAt": "2026-12-20T18:30:00-05:00",
+    "summary": "SOLD OUT",
     "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3641007",
     "source": {
       "name": "Duende",
@@ -1305,6 +1188,18 @@
     "venue": "Nietzsche's",
     "startsAt": "2026-12-25T20:00:00-05:00",
     "eventUrl": "https://www.nietzschesbuffalo.com/events-music/open-late",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
+  },
+  {
+    "id": "nietzsches-erie-lackawanna",
+    "band": "Erie Lackawanna Railroad",
+    "venue": "Nietzsche's",
+    "startsAt": "2026-12-25T21:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/erie-lackawanna",
     "source": {
       "name": "Nietzsche's",
       "kind": "website",
@@ -1835,16 +1730,17 @@
     }
   },
   {
-    "id": "nietzsches-sitar-jams-5fjh9-ymb97",
-    "band": "TBA",
+    "id": "nietzsches-captain-tom-jam",
+    "band": "Captain Tom’s New Year’s Eve Jam",
     "venue": "Nietzsche's",
     "startsAt": "2026-12-31T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9-ymb97",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/captain-tom-jam",
     "source": {
       "name": "Nietzsche's",
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
+    },
+    "genre": "Jam"
   },
   {
     "id": "the-caz-caz-nye-the-early-ball-drop-featuring-make-me-smile-live-31-dec",
@@ -1889,7 +1785,7 @@
   },
   {
     "id": "nietzsches-sitar-jams-5fjh9-ymb97-pkjsl",
-    "band": "TBA",
+    "band": "NYE BANGER w Tsavo Highway, Roy G Biv, Slip Madigan, and Romcom Victims",
     "venue": "Nietzsche's",
     "startsAt": "2026-12-31T20:00:00-05:00",
     "eventUrl": "https://www.nietzschesbuffalo.com/events-music/sitar-jams-5fjh9-ymb97-pkjsl",
@@ -2206,6 +2102,18 @@
       "url": "https://recroombuffalo.com/concerts/"
     },
     "genre": "Watch Party"
+  },
+  {
+    "id": "nietzsches-band-named-sue-december",
+    "band": "Buffalo’s Band Named Sue",
+    "venue": "Nietzsche's",
+    "startsAt": "2027-01-03T18:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/band-named-sue-december",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
+    }
   },
   {
     "id": "mohawk-place-2027-01-05-the-damone-jackson-outcome",
@@ -2910,7 +2818,7 @@
   },
   {
     "id": "nietzsches-houseplant-buffalo",
-    "band": "Houseplant",
+    "band": "Houseplant wsg Shapes the Band",
     "venue": "Nietzsche's",
     "startsAt": "2027-01-16T20:00:00-05:00",
     "eventUrl": "https://www.nietzschesbuffalo.com/events-music/houseplant-buffalo",
@@ -2997,6 +2905,21 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "the-caz-greg-klyma-16-dec",
+    "band": "GREG KLYMA",
+    "venue": "The Caz",
+    "startsAt": "2027-01-20T19:00:00-05:00",
+    "price": "$12",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/greg-klyma-16-dec",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    },
+    "genre": "Americana"
   },
   {
     "id": "mr-goodbar-2027-01-20-attic-and-1st-floor-karaoke-and-rotating-live-mu",
@@ -3157,6 +3080,18 @@
       "name": "Mr. Goodbar",
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "nietzsches-funktional-flow-buffalo-2027",
+    "band": "Funktional Flow wsg Beu",
+    "venue": "Nietzsche's",
+    "startsAt": "2027-01-22T20:00:00-05:00",
+    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/funktional-flow-buffalo-2027",
+    "source": {
+      "name": "Nietzsche's",
+      "kind": "website",
+      "url": "https://www.nietzschesbuffalo.com/events-music"
     }
   },
   {
@@ -3535,5 +3470,98 @@
       "url": "https://recroombuffalo.com/concerts/"
     },
     "genre": "DJ"
+  },
+  {
+    "id": "bpo-bugs-bunny-at-the-symphony-2027-01-30",
+    "band": "Bugs Bunny at the Symphony",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-01-30T19:30:00-05:00",
+    "summary": "George Daugherty, conductor Celebrate the world’s most popular rabbit as “Bugs Bunny at the Symphony” projects 17 classic Looney Tunes on the big screen while the BPO, conducted by George Daugherty, performs the iconic original scores LIVE. Composed by Carl Stalling, and…",
+    "eventUrl": "https://bpo.org/event/bugs-bunny-at-the-symphony/2027-01-30/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://bpo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "buffalo-iron-works-dngr-presents-pheel-kuhlin-mantis-sound-coffey-kimonofox-karbn-matr",
+    "band": "DNGR Presents: PHEEL, KUHLIN, Mantis Sound, Coffey, Kimonofox, Karbn Matr",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-01-30T20:00:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/dngr-presents-pheel-kuhlin-mantis-sound-coffey-kimonofox-karbn-matr/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-30-early-show-jony-james-band",
+    "band": "Early Show: Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-30T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-01-30-hot-stuff-stratosphere-midtown-drifters-harepin-",
+    "band": "Hot Stuff, Stratosphere, Midtown Drifters, Harepin Turn, Opalite",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-01-30T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-01-30-2nd-floor-doors-metal-show-with-necropsy-other-b",
+    "band": "Metal Show with Necropsy, other bands TBA",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-01-30T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Metal"
+  },
+  {
+    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-y6l5m",
+    "band": "90s Brunch W/ Ed Wyner",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-01-31T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-y6l5m",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    }
+  },
+  {
+    "id": "electric-city-devastation-dance-recital",
+    "band": "Devastation Dance Recital",
+    "venue": "Electric City",
+    "startsAt": "2027-01-31T15:00:00-05:00",
+    "price": "$18–$80",
+    "summary": "The Devastation Dance Recital is an exciting showcase presented by the Devastation Dance Company (DDC). This event highlights the incredible talents of dancers ranging from the youngest performers to seasoned artists, celebrating their hard work and dedication. Attendees can…",
+    "eventUrl": "https://electriccity.com/events/devastation-dance-recital/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    }
   }
 ]
