@@ -338,247 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mr-goodbar-2026-12-17-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
-    "band": "Open Mic Comedy",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-17T20:00:00-05:00",
-    "summary": "Attic. DJ Mike West on the 1st floor.",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "bpo-holiday-pops-2026-12-18",
-    "band": "Holiday Pops",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-18T10:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Holiday Pops is Buffalo’s most cherished seasonal tradition for a reason. It is pure shared joy. Under Ron Spigelman, the BPO fills Kleinhans with familiar favorites, fresh surprises, and the warmth you feel the moment you walk into the…",
-    "eventUrl": "https://bpo.org/event/holiday-pops/2026-12-18/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "babeville-that-comedy-show-presents-st-jacobs-christmas-cabaret",
-    "band": "That Comedy Show presents: St. Jacob's Christmas Cabaret",
-    "venue": "Babeville",
-    "startsAt": "2026-12-18T20:00:00-05:00",
-    "summary": "That Comedy Show at Babeville presents St. Jacob's Christmas Cabaret live at The 9th Ward December 18th",
-    "eventUrl": "https://babevillebuffalo.com/events/that-comedy-show-presents-st-jacobs-christmas-cabaret/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    },
-    "genre": "Comedy"
-  },
-  {
-    "id": "buffalo-iron-works-the-shakermakers-w-johnny-the-man-kids",
-    "band": "The Shakermakers w/ Johnny & the Man Kids",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-18T20:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-18-xxxmas-mohawk-place-s-holiday-party",
-    "band": "XXXMAS: Mohawk Place’s Holiday Party",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-18T20:00:00-05:00",
-    "price": "$10 adv / $15 at door",
-    "summary": "The Glam Vamps, Adelaide, Pretty Good State University, and Brass Pro.",
-    "eventUrl": "https://www.facebook.com/events/1682480203518488",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "mr-goodbar-2026-12-18-1st-floor-the-spin-wires-not-normal",
-    "band": "The Spin Wires & Not Normal",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-18T21:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-drbh7",
-    "band": "brunch with santa",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-19T10:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-drbh7",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
-    }
-  },
-  {
-    "id": "duende-3722346",
-    "band": "Mimosas & Minuets",
-    "venue": "Duende",
-    "startsAt": "2026-12-19T13:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3722346",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-live-music-by-maria-sebastian",
-    "band": "Live Music by Maria Sebastian",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-19T13:00:00-05:00",
-    "summary": "Singer/songwriter, Maria Sebastian, plays live at our Haus performing music from folk and rock to classic country and Americana as well as some of her originals. Maria was inducted into the Buffalo Music Hall of Fame in 2021 and opened for many national bands including the…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-music-by-maria-sebastian/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "the-caz-bello-voice-a-choired-taste-adult-group-bella-s-group-and-teens-adults-19-dec",
-    "band": "Bello Voice A'Choired Taste Adult Group, Bella's Group and Teens & Adults",
-    "venue": "The Caz",
-    "startsAt": "2026-12-19T13:00:00-05:00",
-    "price": "$15.70",
-    "summary": "Doors 12:00 pm. Show 1:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/bello-voice-a-choired-taste-adult-group-bella-s-group-and-teens-adults-19-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "sportsmens-tavern-tom-hambridge-out-front-sportsmens",
-    "band": "Tom Hambridge Out Front",
-    "venue": "Sportsmen's Tavern",
-    "startsAt": "2026-12-19T15:00:00-05:00",
-    "summary": "Sportsmens presents Tom Hambridge Out Front Saturday, December 19, 2026 3pm $25.00 + Online fee TOM HAMBRIDGE OUT FRONT The Songs. The Stories. The Show. Tom Hambridge is a five-time GRAMMY Award-winning songwriter, producer, vocalist, and drummer whose extraordinary career has…",
-    "eventUrl": "https://sportsmensbuffalo.com/single/tom-hambridge-out-front-sportsmens/",
-    "source": {
-      "name": "Sportsmen's Tavern",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "the-cave-gypsy-queen-the-cave",
-    "band": "Gypsy Queen",
-    "venue": "The Cave",
-    "startsAt": "2026-12-19T15:00:00-05:00",
-    "summary": "The Cave presents Gypsy Queen An Afternoon of Heart & Fleetwood Mac Saturday, December 19, 2026 $15ad + Online Fee, $20 at the door 2pm Doors, 3pm Showtime",
-    "eventUrl": "https://sportsmensbuffalo.com/single/gypsy-queen-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    }
-  },
-  {
-    "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54-x7rnm",
-    "band": "Celtic Sessions",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-19T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/celtic-sessions-october-yhw2w-ygf54-x7rnm",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "duende-3643439",
-    "band": "Tom Stahl & the Dangerfields",
-    "venue": "Duende",
-    "startsAt": "2026-12-19T17:00:00-05:00",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3643439",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "mohawk-place-2026-12-19-jony-james-band",
-    "band": "Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-19T17:00:00-05:00",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-holiday-show-with-the-bergholz-german-band",
-    "band": "Holiday Show with the Bergholz German Band!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-19T17:30:00-05:00",
-    "summary": "🇩🇪🍺 AN EVENING WITH THE BERGHOLZ GERMAN BAND! Get ready for a whole lot of PROSTING when the Bergholz German Band takes over the Haus! Fresh off their induction into the 2026 Buffalo Music Hall of Fame, this incredible group brings the sound, energy and tradition of…",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/holiday-show-with-the-bergholz-german-band/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    }
-  },
-  {
-    "id": "bpo-holiday-pops-2026-12-19",
-    "band": "Holiday Pops",
-    "venue": "Kleinhans Music Hall",
-    "startsAt": "2026-12-19T19:30:00-05:00",
-    "summary": "[vc_row][vc_column][vc_column_text css=””]Holiday Pops is Buffalo’s most cherished seasonal tradition for a reason. It is pure shared joy. Under Ron Spigelman, the BPO fills Kleinhans with familiar favorites, fresh surprises, and the warmth you feel the moment you walk into the…",
-    "eventUrl": "https://bpo.org/event/holiday-pops/2026-12-19/",
-    "source": {
-      "name": "Kleinhans Music Hall",
-      "kind": "website",
-      "url": "https://bpo.org/events/"
-    },
-    "genre": "Classical"
-  },
-  {
-    "id": "buffalo-iron-works-driftwood-3",
-    "band": "Driftwood w/ Folkfaces",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-19T20:00:00-05:00",
-    "summary": "Driftwood Music has guided Driftwood to hallowed ground many times since its founding members, Joe Kollar and Dan Forsyth, started making music as high schoolers in Joe’s parents’ basement. Whether the Upstate New York folk rock group—which today also includes violinist Claire…",
-    "eventUrl": "https://buffaloironworks.com/event/driftwood-3/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    },
-    "genre": "Folk"
-  },
-  {
     "id": "mohawk-place-2026-12-19-spooky-solstice-show-the-atrocity-tourist-hell-e",
     "band": "Spooky Solstice Show: The Atrocity Tourist, Hell Ever After, DredNeks",
     "venue": "Mohawk Place",
@@ -591,45 +350,6 @@
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
     }
-  },
-  {
-    "id": "nietzsches-tba-bills-game",
-    "band": "Bills, Beers, BBQ, and Bellanti",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-19T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/tba-bills-game",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "duende-3707921",
-    "band": "Bears V Bills",
-    "venue": "Duende",
-    "startsAt": "2026-12-19T20:20:00-05:00",
-    "summary": "Join us in the Watu Cantina for the game!",
-    "eventUrl": "https://duendesilo.city/buffalo-duende-at-silo-city-events#3707921",
-    "source": {
-      "name": "Duende",
-      "kind": "website",
-      "url": "https://duendesilo.city/buffalo-duende-at-silo-city-events"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-saturday-dj-late-night-2026-12-19",
-    "band": "Saturday DJ LATE NIGHT!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-19T21:00:00-05:00",
-    "summary": "Join us every Saturday 9PM-Midnight with special DJ Performances!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/saturday-dj-late-night/2026-12-19/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "DJ"
   },
   {
     "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg",
@@ -2647,6 +2367,20 @@
     "genre": "Classical"
   },
   {
+    "id": "babeville-bird-soup-late-night-vol-9",
+    "band": "Bird Soup Late Night Vol. 9",
+    "venue": "Babeville",
+    "startsAt": "2027-01-16T20:00:00-05:00",
+    "summary": "That Comedy Show @ Babeville & Ultrabird Studios presents Bird Soup Late Night Vol. 9 live at The 9th Ward",
+    "eventUrl": "https://babevillebuffalo.com/events/bird-soup-late-night-vol-9/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
+    },
+    "genre": "Comedy"
+  },
+  {
     "id": "mohawk-place-2027-01-16-early-show-jony-james-band",
     "band": "Early Show: Jony James Band",
     "venue": "Mohawk Place",
@@ -2709,6 +2443,20 @@
       "name": "Electric City",
       "kind": "website",
       "url": "https://electriccity.com/"
+    }
+  },
+  {
+    "id": "the-caz-frozen-family-movie-pancakes-pictures-17-jan",
+    "band": "Frozen - Family Movie - Pancakes & Pictures",
+    "venue": "The Caz",
+    "startsAt": "2027-01-17T12:00:00-05:00",
+    "price": "$24.99–$34.99",
+    "summary": "Doors 11:00 am. Show 12:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/frozen-family-movie-pancakes-pictures-17-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
     }
   },
   {
@@ -3202,6 +2950,20 @@
     }
   },
   {
+    "id": "the-caz-fuzzy-thurston-teddy-long-the-writer-s-room-28-jan",
+    "band": "FUZZY THURSTON & TEDDY LONG -  The Writer's Room",
+    "venue": "The Caz",
+    "startsAt": "2027-01-28T19:00:00-05:00",
+    "price": "$12",
+    "summary": "Doors 5:30 pm. Show 7:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/fuzzy-thurston-teddy-long-the-writer-s-room-28-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
+  },
+  {
     "id": "electric-city-adam-carolla",
     "band": "Adam Carolla",
     "venue": "Electric City",
@@ -3431,6 +3193,19 @@
       "name": "Electric City",
       "kind": "website",
       "url": "https://electriccity.com/"
+    }
+  },
+  {
+    "id": "babeville-tommy-emmanuel-cgp-w-special-guest-jack-schneider",
+    "band": "Tommy Emmanuel, CGP w. special guest Jack Schneider",
+    "venue": "Babeville",
+    "startsAt": "2027-01-31T20:00:00-05:00",
+    "summary": "Asbury · DSP Shows presents Tommy Emmanuel, CGP - Living in the Light Tour with special guest Jack Schneider",
+    "eventUrl": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
+    "source": {
+      "name": "Babeville",
+      "kind": "website",
+      "url": "https://babevillebuffalo.com/events/"
     }
   },
   {
