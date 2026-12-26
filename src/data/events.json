@@ -338,59 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-24-gothic-christmas-with-dj-cainite",
-    "band": "Gothic Christmas with DJ Cainite",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-24T19:00:00-05:00",
-    "price": "$10",
-    "summary": "Join us on X-Mas Eve for a night of dancing, blood-drinking, and merry-making. Cause who says you can’t enjoy the yuletide season with some goth rock, deathrock, and darkwave?",
-    "eventUrl": "https://www.facebook.com/events/2309388936682830",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    },
-    "genre": "DJ"
-  },
-  {
-    "id": "mr-goodbar-2026-12-24-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
-    "band": "Open Mic Comedy",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-24T20:00:00-05:00",
-    "summary": "Attic. DJ Mike West on the 1st floor.",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Open Mic"
-  },
-  {
-    "id": "nietzsches-open-late",
-    "band": "LATE OPEN",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-25T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/open-late",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "nietzsches-erie-lackawanna",
-    "band": "Erie Lackawanna Railroad",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-25T21:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/erie-lackawanna",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
     "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54-7w5sx",
     "band": "Celtic Sessions",
     "venue": "Nietzsche's",
@@ -2347,6 +2294,20 @@
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "the-caz-begin-again-dinner-a-movie-26-jan",
+    "band": "Begin Again - Dinner & A Movie",
+    "venue": "The Caz",
+    "startsAt": "2027-01-26T18:30:00-05:00",
+    "price": "$34.99",
+    "summary": "Doors 5:30 pm. Show 6:30 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/begin-again-dinner-a-movie-26-jan",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    }
   },
   {
     "id": "kleinhans-buffalo-chamber-music-society-quatuor-diotima",
