@@ -338,69 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "nietzsches-celtic-sessions-october-yhw2w-ygf54-7w5sx",
-    "band": "Celtic Sessions",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-26T16:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/celtic-sessions-october-yhw2w-ygf54-7w5sx",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Folk"
-  },
-  {
-    "id": "mohawk-place-2026-12-26-jony-james-band",
-    "band": "Jony James Band",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-26T17:00:00-05:00",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "rec-room-home-by-10-kissmas-bash-edition",
-    "band": "Home By 10 – Kissmas Bash Edition",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-26T18:00:00-05:00",
-    "summary": "With Home By 10 - Kissmas Bash Edition. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/home-by-10-kissmas-bash-edition/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    }
-  },
-  {
-    "id": "nietzsches-organ-fairchild",
-    "band": "Organ Fairchild: The Night After Christmas",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-26T19:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/organ-fairchild",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "town-ballroom-dave-matthews-tribute-band-dangerous-hours-2026-nye-run",
-    "band": "Dave Matthews Tribute Band – Dangerous Hours 2026 NYE Run",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-12-26T19:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/dave-matthews-tribute-band-dangerous-hours-2026-nye-run/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    },
-    "genre": "Tribute"
-  },
-  {
     "id": "mohawk-place-2026-12-26-stoneflower-plays-bowie",
     "band": "Stoneflower plays Bowie",
     "venue": "Mohawk Place",
@@ -425,46 +362,6 @@
       "name": "Mr. Goodbar",
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "the-cave-the-outta-hand-band-holiday-jam-the-cave",
-    "band": "The Outta Hand Band Holiday Jam",
-    "venue": "The Cave",
-    "startsAt": "2026-12-26T20:00:00-05:00",
-    "summary": "The Cave presents The Outta Hand Band Holiday Jam Saturday, December 26, 2026 7pm Doors, 8pm Showtime $10ad + Online fee /$12door",
-    "eventUrl": "https://sportsmensbuffalo.com/single/the-outta-hand-band-holiday-jam-the-cave/",
-    "source": {
-      "name": "The Cave",
-      "kind": "website",
-      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "hofbrauhaus-buffalo-saturday-dj-late-night-2026-12-26",
-    "band": "Saturday DJ LATE NIGHT!",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-26T21:00:00-05:00",
-    "summary": "Join us every Saturday 9PM-Midnight with special DJ Performances!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/saturday-dj-late-night/2026-12-26/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "DJ"
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty",
-    "band": "Jukeboxxx",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-26T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -1134,12 +1031,12 @@
     }
   },
   {
-    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03",
+    "id": "rec-room-buffalo-bills-viewing-party-2027-01-03-2",
     "band": "Buffalo Bills Viewing Party",
     "venue": "Rec Room",
     "startsAt": "2027-01-03T13:00:00-05:00",
     "summary": "With Buffalo Bills. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03/",
+    "eventUrl": "https://recroombuffalo.com/tm-event/buffalo-bills-viewing-party-2027-01-03-2/",
     "source": {
       "name": "Rec Room",
       "kind": "website",
@@ -3039,5 +2936,19 @@
       "url": "https://townballroom.com/events/"
     },
     "genre": "Jam"
+  },
+  {
+    "id": "mohawk-place-2027-02-08-musicology-trivia",
+    "band": "Musicology Trivia",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-02-08T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    },
+    "genre": "Trivia"
   }
 ]
