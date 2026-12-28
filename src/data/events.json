@@ -338,113 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-26-stoneflower-plays-bowie",
-    "band": "Stoneflower plays Bowie",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-26T20:00:00-05:00",
-    "price": "$15",
-    "summary": "An evening of David Bowie songs performed by local band Stoneflower, featuring Geno McManus, Nick Gonzales, Scott Molloy & Brandon Delmont.",
-    "eventUrl": "https://www.facebook.com/events/2507221729803441",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-26-2nd-floor-doors-get-capone-johnny-the-man-kids",
-    "band": "Get Capone & Johnny & The Man Kids",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-26T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "hofbrauhaus-buffalo-brunch-with-the-die-haus-band",
-    "band": "Brunch with the Die Haus Band",
-    "venue": "Hofbräuhaus Buffalo",
-    "startsAt": "2026-12-27T11:00:00-05:00",
-    "summary": "Come visit us for Brunch and listen to the energetic Die Haus Band as they play your German favorites!",
-    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/brunch-with-the-die-haus-band/",
-    "source": {
-      "name": "Hofbräuhaus Buffalo",
-      "kind": "website",
-      "url": "https://www.hofbrauhausbuffalo.com/events/"
-    },
-    "genre": "German"
-  },
-  {
-    "id": "nietzsches-grateful-dans-oct-2026-7y3pm-yyd4m",
-    "band": "The Grateful Dans",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-27T15:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/grateful-dans-oct-2026-7y3pm-yyd4m",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "nietzsches-ann-philippone-oct-2026-7z6jb-ybx2l-ddg27",
-    "band": "Piano Party w Ann Philippone",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-27T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/ann-philippone-oct-2026-7z6jb-ybx2l-ddg27",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Piano"
-  },
-  {
-    "id": "the-caz-cami-clune-with-easae-27-dec",
-    "band": "CAMI CLUNE with EASAE",
-    "venue": "The Caz",
-    "startsAt": "2026-12-27T19:00:00-05:00",
-    "price": "$20",
-    "summary": "Doors 5:30 pm. Show 7:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/cami-clune-with-easae-27-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "babeville-the-quiet-storm-vol-4",
-    "band": "The Quiet Storm Vol. 4",
-    "venue": "Babeville",
-    "startsAt": "2026-12-27T20:00:00-05:00",
-    "summary": "The 9th Ward · Arthaus Collective presents Quiet Storm Vol 4 live in The 9th Ward December 27 2026",
-    "eventUrl": "https://babevillebuffalo.com/events/the-quiet-storm-vol-4/",
-    "source": {
-      "name": "Babeville",
-      "kind": "website",
-      "url": "https://babevillebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee-txndr",
-    "band": "Jazz Cache",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-27T20:30:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/jazz-cache-oct-2026-wgpex-b57yj-jnzpe-bj7y9-hyjee-txndr",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jazz"
-  },
-  {
     "id": "mohawk-place-2026-12-28-early-show-rod-horning-project-reunion-show",
     "band": "Early Show: Rod Horning Project reunion show",
     "venue": "Mohawk Place",
@@ -940,6 +833,20 @@
     }
   },
   {
+    "id": "hofbrauhaus-buffalo-live-german-music-with-hank-katie",
+    "band": "LIVE GERMAN MUSIC with HANK and KATIE",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2027-01-02T17:30:00-05:00",
+    "summary": "Don’t miss Hank & Katie, an accordion and saxophone duo, bringing authentic and lively Bavarian-style live music to the Hof!",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-hank-katie/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "German"
+  },
+  {
     "id": "town-ballroom-king-buffalo-handsome-jack-3",
     "band": "King Buffalo & Handsome Jack",
     "venue": "Town Ballroom",
@@ -1192,6 +1099,20 @@
     "genre": "Karaoke"
   },
   {
+    "id": "hofbrauhaus-buffalo-live-german-music-with-frank-reino",
+    "band": "LIVE GERMAN MUSIC with FRANK REINO",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2027-01-08T17:00:00-05:00",
+    "summary": "Join us for an evening with the talented, Frank Reino and his solo accordion performance at the Hof! We’re sure you’ll love his unique style and passion as he plays both traditional German music and soulful melodies.",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-frank-reino/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "German"
+  },
+  {
     "id": "rec-room-dueling-pianos-5",
     "band": "Dueling Pianos",
     "venue": "Rec Room",
@@ -1300,6 +1221,20 @@
       "kind": "website",
       "url": "https://mrgoodbarbuffalo.com/calendar/"
     }
+  },
+  {
+    "id": "hofbrauhaus-buffalo-live-german-music-with-parkside-brass",
+    "band": "LIVE GERMAN MUSIC with PARKSIDE BRASS",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2027-01-09T17:30:00-05:00",
+    "summary": "Get ready for a night of bold, brassy, and Bavarian fun as Parkside Brass takes our stage! Their high-energy performance will have you clinking steins, tapping your feet, and singing along to both traditional German, Austrian, and Bavarian music and modern hits. Prost!",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/live-german-music-with-parkside-brass/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "Classical"
   },
   {
     "id": "the-caz-petty-project-the-music-of-tom-petty-09-jan",
@@ -2044,8 +1979,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-22-1st-floor-uncovered",
-    "band": "UnCovered",
+    "id": "mr-goodbar-2027-01-22-1st-floor-sliver",
+    "band": "Sliver",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-22T21:00:00-05:00",
     "summary": "1st floor",
@@ -2950,5 +2885,72 @@
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Trivia"
+  },
+  {
+    "id": "kleinhans-buffalo-chamber-music-society-brentano-quartet",
+    "band": "Buffalo Chamber Music Society: Brentano Quartet",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-02-09T19:30:00-05:00",
+    "summary": "Brentano Quartet — Program Repertoire : Beethoven: Quartet in Eb-Major, Op. 74 Shostakovich: Fugue in Eb- minor, Op. 87 No. 14 (arranged for quartet) Shostakovich: Quartet No. 15 in E-b minor, Op. 144 — To purchase tickets for Buffalo Chamber Music Society: Brentano Quartet,…",
+    "eventUrl": "https://kleinhansbuffalo.org/event/buffalo-chamber-music-society-brentano-quartet/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://kleinhansbuffalo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "mohawk-place-2027-02-09-the-damone-jackson-outcome",
+    "band": "The Damone Jackson Outcome",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-02-09T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "rec-room-that-1-guy",
+    "band": "That 1 Guy",
+    "venue": "Rec Room",
+    "startsAt": "2027-02-09T20:00:00-05:00",
+    "summary": "16 and up",
+    "eventUrl": "https://recroombuffalo.com/tm-event/that-1-guy/",
+    "source": {
+      "name": "Rec Room",
+      "kind": "website",
+      "url": "https://recroombuffalo.com/concerts/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-02-09-1st-floor-rotating-djs",
+    "band": "Rotating DJs",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-02-09T22:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "hofbrauhaus-buffalo-open-mic-night-with-michael-hund-2027-02-10",
+    "band": "OPEN MIC NIGHT with Michael Hund",
+    "venue": "Hofbräuhaus Buffalo",
+    "startsAt": "2027-02-10T18:00:00-05:00",
+    "summary": "Great at singing? Let’s hear it! LOVE wings?! We got ’em! Ten wings for $10.00! Open Mic Night + Wing Night with Michael Hund. Don’t miss it!",
+    "eventUrl": "https://www.hofbrauhausbuffalo.com/event/open-mic-night-with-michael-hund/2027-02-10/",
+    "source": {
+      "name": "Hofbräuhaus Buffalo",
+      "kind": "website",
+      "url": "https://www.hofbrauhausbuffalo.com/events/"
+    },
+    "genre": "Open Mic"
   }
 ]
