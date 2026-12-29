@@ -338,31 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mohawk-place-2026-12-28-early-show-rod-horning-project-reunion-show",
-    "band": "Early Show: Rod Horning Project reunion show",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-28T16:00:00-05:00",
-    "price": "$5",
-    "eventUrl": "https://www.facebook.com/events/2668394540261148",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-tom-robert-buffalo-october-lr2aw",
-    "band": "Tom Robert & the Mystics",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-28T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/tom-robert-buffalo-october-lr2aw",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
     "id": "mohawk-place-2026-12-28-musicology-trivia",
     "band": "Musicology Trivia",
     "venue": "Mohawk Place",
@@ -374,19 +349,6 @@
       "url": "https://mohawkplacebuffalo.com/events/"
     },
     "genre": "Trivia"
-  },
-  {
-    "id": "nietzsches-songwriter-showcase-open-mic-buffalo-october-8rb7w-ndsm2-embbc",
-    "band": "Open Mic + Songwriter Showcase",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-28T20:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/songwriter-showcase-open-mic-buffalo-october-8rb7w-ndsm2-embbc",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Open Mic"
   },
   {
     "id": "nietzsches-steam-donkeys-nietzsches-buffalo-october-9lc3j-899xa-xjbjx",
@@ -1682,8 +1644,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-16-2nd-floor-doors-crimson-cactus",
-    "band": "Crimson Cactus",
+    "id": "mr-goodbar-2027-01-16-2nd-floor-doors-crimson-cactus-domo-catchphrase",
+    "band": "Crimson Cactus, Domo, Catchphrase",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-16T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -2060,8 +2022,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-23-2nd-floor-doors-brittle-minds",
-    "band": "Brittle Minds",
+    "id": "mr-goodbar-2027-01-23-2nd-floor-doors-brittle-minds-jagged-little-bill",
+    "band": "Brittle Minds & Jagged Little Bills",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-23T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -2441,8 +2403,8 @@
     }
   },
   {
-    "id": "mr-goodbar-2027-01-30-2nd-floor-doors-metal-show-with-necropsy-other-b",
-    "band": "Metal Show with Necropsy, other bands TBA",
+    "id": "mr-goodbar-2027-01-30-2nd-floor-doors-metal-show-with-necropsy-fooled-",
+    "band": "Metal Show with Necropsy, Fooled by Eve, KAPS$,",
     "venue": "Mr. Goodbar",
     "startsAt": "2027-01-30T20:00:00-05:00",
     "summary": "2nd floor. Doors",
@@ -2952,5 +2914,19 @@
       "url": "https://www.hofbrauhausbuffalo.com/events/"
     },
     "genre": "Open Mic"
+  },
+  {
+    "id": "mr-goodbar-2027-02-10-attic-and-1st-floor-karaoke-and-rotating-live-mu",
+    "band": "Karaoke and rotating Live Music",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-02-10T21:00:00-05:00",
+    "summary": "Attic and 1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Karaoke"
   }
 ]
