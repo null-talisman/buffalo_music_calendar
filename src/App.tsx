@@ -110,7 +110,7 @@ export default function App() {
       <footer className="colophon">
         <p>
           For questions or support, please email{" "}
-          <a href="mailto:support@buffalomusiccalendar.com">support@buffalomusiccalendar.com</a>
+          <a href="mailto:tyler@bonilla.one">tyler@bonilla.one</a>
         </p>
         <img className="visitors" src={VISITORS} alt="Visitor count" />
       </footer>
