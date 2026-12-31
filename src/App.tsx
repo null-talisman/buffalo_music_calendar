@@ -2,6 +2,7 @@ import { useState } from "react";
 import { loadShows } from "./lib/loadEvents";
 import { datesForView, formatDateSpan, type CalendarView } from "./lib/weekend";
 import { CalendarBoard } from "./components/CalendarBoard";
+import { MonthBoard } from "./components/MonthBoard";
 
 const VISITORS =
   "https://hitscounter.dev/api/hit?url=www.buffalomusiccalendar.com&label=Visitors&icon=cup-straw&color=%230a58ca&message=&style=flat&tz=UTC";
@@ -10,6 +11,8 @@ const VIEWS: readonly { id: CalendarView; label: string; caption: string }[] = [
   { id: "today", label: "Today", caption: "Today" },
   { id: "weekend", label: "Weekend", caption: "This weekend" },
   { id: "week", label: "Week", caption: "Next 7 days" },
+  { id: "two-weeks", label: "2 weeks", caption: "Next 14 days" },
+  { id: "month", label: "30 days", caption: "Next 30 days" },
 ];
 
 const ALL = "";
@@ -99,7 +102,11 @@ export default function App() {
           </div>
         </div>
       </header>
-      <CalendarBoard view={view} dates={dates} shows={shows} filtered={filtered} />
+      {view === "two-weeks" || view === "month" ? (
+        <MonthBoard dates={dates} shows={shows} showsPerDay={view === "month" ? 3 : 6} />
+      ) : (
+        <CalendarBoard view={view} dates={dates} shows={shows} filtered={filtered} />
+      )}
       <footer className="colophon">
         <p>
           For questions or support, please email{" "}
