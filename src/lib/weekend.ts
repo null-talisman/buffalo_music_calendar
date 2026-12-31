@@ -2,7 +2,7 @@
 // events.json carry an Eastern offset, so they land on the right day for
 // anyone viewing from Buffalo.
 
-export type CalendarView = "today" | "weekend" | "week";
+export type CalendarView = "today" | "weekend" | "week" | "two-weeks" | "month";
 
 export type Weekend = {
   friday: Date;
@@ -35,7 +35,10 @@ export function upcomingWeekend(now: Date = new Date()): Weekend {
   };
 }
 
-/** Today is one day. Weekend is the coming Friday–Sunday. Week is the next 7 days. */
+/**
+ * Today is one day. Weekend is the coming Friday–Sunday. Week, two-weeks and
+ * month are the next 7, 14 and 30 days, counting today.
+ */
 export function datesForView(view: CalendarView, now: Date = new Date()): Date[] {
   const today = startOfDay(now);
   switch (view) {
@@ -46,7 +49,11 @@ export function datesForView(view: CalendarView, now: Date = new Date()): Date[]
       return [weekend.friday, weekend.saturday, weekend.sunday];
     }
     case "week":
-      return Array.from({ length: 7 }, (_, index) => addDays(today, index));
+      return daysFrom(today, 7);
+    case "two-weeks":
+      return daysFrom(today, 14);
+    case "month":
+      return daysFrom(today, 30);
     default: {
       const unhandled: never = view;
       return unhandled;
@@ -76,15 +83,30 @@ export function formatClock(iso: string): string {
   }).format(new Date(iso));
 }
 
-/** "Friday, October 2 · 7:00 PM" */
-export function formatShowWhen(iso: string, timeTbd = false): string {
-  const date = new Date(iso);
-  const day = new Intl.DateTimeFormat("en-US", {
+/** "7p" or "7:30p", for the narrow calendar cells */
+export function formatShortClock(iso: string): string {
+  return formatClock(iso)
+    .replace(":00", "")
+    .replace(/\s*([AP])M$/, (_, half: string) => half.toLowerCase());
+}
+
+/** "Oct" */
+export function formatMonth(date: Date): string {
+  return new Intl.DateTimeFormat("en-US", { month: "short" }).format(date);
+}
+
+/** "Friday, October 2" */
+export function formatLongDay(date: Date): string {
+  return new Intl.DateTimeFormat("en-US", {
     weekday: "long",
     month: "long",
     day: "numeric",
   }).format(date);
-  return `${day} · ${timeTbd ? "Time TBD" : formatClock(iso)}`;
+}
+
+/** "Friday, October 2 · 7:00 PM" */
+export function formatShowWhen(iso: string, timeTbd = false): string {
+  return `${formatLongDay(new Date(iso))} · ${timeTbd ? "Time TBD" : formatClock(iso)}`;
 }
 
 export function sameDay(iso: string, date: Date): boolean {
@@ -100,6 +122,10 @@ function startOfDay(date: Date): Date {
   const copy = new Date(date);
   copy.setHours(0, 0, 0, 0);
   return copy;
+}
+
+function daysFrom(first: Date, count: number): Date[] {
+  return Array.from({ length: count }, (_, index) => addDays(first, index));
 }
 
 function addDays(date: Date, days: number): Date {

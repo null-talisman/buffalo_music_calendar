@@ -1,25 +1,18 @@
-import { useEffect, useRef } from "react";
 import type { Show } from "../types";
+import { useDialog } from "../lib/useDialog";
 import { formatShowWhen } from "../lib/weekend";
 import { GenreTag } from "./GenreTag";
 
-export function EventDialog({ show, onClose }: { show: Show; onClose: () => void }) {
-  const closeRef = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    closeRef.current?.focus();
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      document.removeEventListener("keydown", onKey);
-    };
-  }, [onClose]);
+export function EventDialog({
+  show,
+  onClose,
+  closeLabel = "Close",
+}: {
+  show: Show;
+  onClose: () => void;
+  closeLabel?: string;
+}) {
+  const closeRef = useDialog(onClose);
 
   return (
     <div className="backdrop" onClick={onClose}>
@@ -31,7 +24,7 @@ export function EventDialog({ show, onClose }: { show: Show; onClose: () => void
         onClick={(event) => event.stopPropagation()}
       >
         <button ref={closeRef} type="button" className="popup-close" onClick={onClose}>
-          Close
+          {closeLabel}
         </button>
         <p className="popup-venue">{show.venue}</p>
         {show.genre ? <GenreTag genre={show.genre} /> : null}
