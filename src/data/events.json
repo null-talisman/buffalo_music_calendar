@@ -338,115 +338,6 @@
     "genre": "Classical"
   },
   {
-    "id": "mr-goodbar-2026-12-29-1st-floor-rotating-djs",
-    "band": "Rotating DJs",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-29T22:00:00-05:00",
-    "summary": "1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "mohawk-place-2026-12-30-hall-of-fame-masters-series-george-puleo",
-    "band": "Hall of Fame Masters Series: George Puleo",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-30T19:00:00-05:00",
-    "price": "$10",
-    "summary": "Celebrate Buffalo guitar legend George Puleo with a Q&A and a full-band concert featuring Ed Croft (bass), Harry Graser (keys), Damone Jackson (drums), and Jackson Edwards (bass). Expect improv jams and behind-the-scenes stories from the local music scene.",
-    "eventUrl": "https://mohawkplacebuffalo.com/events/",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-30-attic-and-1st-floor-karaoke-and-rotating-live-mu",
-    "band": "Karaoke and rotating Live Music",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-30T21:00:00-05:00",
-    "summary": "Attic and 1st floor",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Karaoke"
-  },
-  {
-    "id": "mohawk-place-2026-12-31-early-show-starjuice-disorderly-house-brutal-lla",
-    "band": "Early Show: Starjuice, Disorderly House, Brutal Llama",
-    "venue": "Mohawk Place",
-    "startsAt": "2026-12-31T18:00:00-05:00",
-    "price": "$10",
-    "summary": "Join us on NYE as Starjuice return to the stage playing some of their crowd favorites from their discography in this special reunion show!",
-    "eventUrl": "https://www.facebook.com/events/1042659928884989",
-    "source": {
-      "name": "Mohawk Place",
-      "kind": "website",
-      "url": "https://mohawkplacebuffalo.com/events/"
-    }
-  },
-  {
-    "id": "nietzsches-captain-tom-jam",
-    "band": "Captain Tom’s New Year’s Eve Jam",
-    "venue": "Nietzsche's",
-    "startsAt": "2026-12-31T18:00:00-05:00",
-    "eventUrl": "https://www.nietzschesbuffalo.com/events-music/captain-tom-jam",
-    "source": {
-      "name": "Nietzsche's",
-      "kind": "website",
-      "url": "https://www.nietzschesbuffalo.com/events-music"
-    },
-    "genre": "Jam"
-  },
-  {
-    "id": "the-caz-caz-nye-the-early-ball-drop-featuring-make-me-smile-live-31-dec",
-    "band": "CAZ NYE: The Early Ball Drop Featuring MAKE ME SMILE LIVE!",
-    "venue": "The Caz",
-    "startsAt": "2026-12-31T19:00:00-05:00",
-    "price": "$127",
-    "summary": "Doors 6:00 pm. Show 7:00 pm.",
-    "eventUrl": "https://www.thecazbuffalo.com/shows/caz-nye-the-early-ball-drop-featuring-make-me-smile-live-31-dec",
-    "source": {
-      "name": "The Caz",
-      "kind": "website",
-      "url": "https://www.thecazbuffalo.com/shows"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-31-2nd-floor-doors-crush-crush-crush",
-    "band": "Crush, Crush, Crush",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-31T20:00:00-05:00",
-    "summary": "2nd floor. Doors",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    }
-  },
-  {
-    "id": "mr-goodbar-2026-12-31-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
-    "band": "Open Mic Comedy",
-    "venue": "Mr. Goodbar",
-    "startsAt": "2026-12-31T20:00:00-05:00",
-    "summary": "Attic. DJ Mike West on the 1st floor.",
-    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
-    "source": {
-      "name": "Mr. Goodbar",
-      "kind": "website",
-      "url": "https://mrgoodbarbuffalo.com/calendar/"
-    },
-    "genre": "Open Mic"
-  },
-  {
     "id": "nietzsches-sitar-jams-5fjh9-ymb97-pkjsl",
     "band": "NYE BANGER w Tsavo Highway, Roy G Biv, Slip Madigan, and Romcom Victims",
     "venue": "Nietzsche's",
@@ -456,43 +347,6 @@
       "name": "Nietzsche's",
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
-    }
-  },
-  {
-    "id": "town-ballroom-mersiv-new-years-eve",
-    "band": "Mersiv – New Years Eve",
-    "venue": "Town Ballroom",
-    "startsAt": "2026-12-31T20:00:00-05:00",
-    "eventUrl": "https://townballroom.com/event/mersiv-new-years-eve/town-ballroom/buffalo-new-york/",
-    "source": {
-      "name": "Town Ballroom",
-      "kind": "website",
-      "url": "https://townballroom.com/events/"
-    }
-  },
-  {
-    "id": "buffalo-iron-works-se2-silent-disco-presents-nye-silent-disco",
-    "band": "SE2 Silent Disco Presents: NYE Silent Disco",
-    "venue": "Buffalo Iron Works",
-    "startsAt": "2026-12-31T21:00:00-05:00",
-    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
-    "eventUrl": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/",
-    "source": {
-      "name": "Buffalo Iron Works",
-      "kind": "website",
-      "url": "https://buffaloironworks.com/events-calendar/"
-    }
-  },
-  {
-    "id": "jack-rabbit-the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s",
-    "band": "New Year’s Eve with Witty Tarbox",
-    "venue": "Jack Rabbit",
-    "startsAt": "2026-12-31T21:00:00-05:00",
-    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/the-sideways-5-xez22-f3ed2-nzrzm-4asty-s659s",
-    "source": {
-      "name": "Jack Rabbit",
-      "kind": "website",
-      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
     }
   },
   {
@@ -508,34 +362,6 @@
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
     }
-  },
-  {
-    "id": "rec-room-new-years-eve",
-    "band": "New Year’s Eve",
-    "venue": "Rec Room",
-    "startsAt": "2026-12-31T21:00:00-05:00",
-    "summary": "With Biacco. 21 and up",
-    "eventUrl": "https://recroombuffalo.com/tm-event/new-years-eve/",
-    "source": {
-      "name": "Rec Room",
-      "kind": "website",
-      "url": "https://recroombuffalo.com/concerts/"
-    }
-  },
-  {
-    "id": "electric-city-yung-bleu-danileigh",
-    "band": "Yung Bleu & Danileigh",
-    "venue": "Electric City",
-    "startsAt": "2026-12-31T22:00:00-05:00",
-    "price": "$40–$150",
-    "summary": "DaniLeigh is an American singer, songwriter, rapper, and dancer known for her contemporary R&B sound infused with elements of hip-hop, Afrobeats, and drill. Born Danielle Leigh Curiel on December 20, 1994, in Miami, Florida, she began her career by posting vocal covers on…",
-    "eventUrl": "https://electriccity.com/events/yung-bleu-danileigh/",
-    "source": {
-      "name": "Electric City",
-      "kind": "website",
-      "url": "https://electriccity.com/"
-    },
-    "genre": "Hip-Hop"
   },
   {
     "id": "jack-rabbit-jecpjtcj33mgnkjp49g7rghe39zax4-tr9eg-fcthe",
@@ -1733,6 +1559,19 @@
     }
   },
   {
+    "id": "sportsmens-tavern-mark-gamsjager-the-lustre-kings-elvis-birthday-bash-sportsmens",
+    "band": "Mark Gamsjager & The Lustre Kings Elvis Birthday Bash",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-01-15T19:00:00-05:00",
+    "summary": "Sportsmens presents Mark Gamsjager & The Lustre Kings Elvis Birthday Bash Friday, January 15, 2027 5pm Doors, 7pm Showtime $15ad + Online fee $20 at the door",
+    "eventUrl": "https://sportsmensbuffalo.com/single/mark-gamsjager-the-lustre-kings-elvis-birthday-bash-sportsmens/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    }
+  },
+  {
     "id": "the-caz-adrianna-noone-w-swim-naked-15-jan",
     "band": "ADRIANNA NOONE w/ Swim Naked",
     "venue": "The Caz",
@@ -2355,6 +2194,20 @@
       "kind": "website",
       "url": "https://www.nietzschesbuffalo.com/events-music"
     }
+  },
+  {
+    "id": "the-cave-in-good-company-peggy-farrell-alex-mcarthur-the-cave",
+    "band": "In Good Company Peggy Farrell & Alex McArthur",
+    "venue": "The Cave",
+    "startsAt": "2027-01-22T20:00:00-05:00",
+    "summary": "The Cave presents In Good Company Peggy Farrell & Alex McArthur Friday, January 22, 2027 7pm Doos, 8pm Showtime",
+    "eventUrl": "https://sportsmensbuffalo.com/single/in-good-company-peggy-farrell-alex-mcarthur-the-cave/",
+    "source": {
+      "name": "The Cave",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/stages/the-cave/"
+    },
+    "genre": "Folk"
   },
   {
     "id": "mr-goodbar-2027-01-22-1st-floor-sliver",
@@ -3259,6 +3112,19 @@
     "genre": "Karaoke"
   },
   {
+    "id": "sportsmens-tavern-bruce-wojick-the-struggle-sportsmens",
+    "band": "Bruce Wojick & The Struggle",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-02-04T19:00:00-05:00",
+    "summary": "Sportsmens presents Bruce Wojick & The Struggle Thursday, February 4, 2027 5pm Doors, 7pm Showtime $20.00 + Online Fee",
+    "eventUrl": "https://sportsmensbuffalo.com/single/bruce-wojick-the-struggle-sportsmens/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    }
+  },
+  {
     "id": "mr-goodbar-2027-02-04-attic-dj-mike-west-on-the-1st-floor-open-mic-com",
     "band": "Open Mic Comedy",
     "venue": "Mr. Goodbar",
@@ -3490,6 +3356,20 @@
     "genre": "Jazz"
   },
   {
+    "id": "sportsmens-tavern-anybody-out-there-the-ultimate-pink-floyd-experience-sportsmens-2",
+    "band": "Anybody Out There The Ultimate Pink Floyd Experience",
+    "venue": "Sportsmen's Tavern",
+    "startsAt": "2027-02-07T16:00:00-05:00",
+    "summary": "Sportsmens presents Anybody Out There The Ultimate Pink Floyd Experience Sunday, February 7, 2027 2pm Doors, 4pm Showtime $25.00 + Online Fee Anybody Out There – The Ultimate Pink Floyd Experience ​ ” I have to say guys, you sound GREAT! Very impressive.” Scott Page,…",
+    "eventUrl": "https://sportsmensbuffalo.com/single/anybody-out-there-the-ultimate-pink-floyd-experience-sportsmens-2/",
+    "source": {
+      "name": "Sportsmen's Tavern",
+      "kind": "website",
+      "url": "https://sportsmensbuffalo.com/calendar/"
+    },
+    "genre": "Rock"
+  },
+  {
     "id": "electric-city-press-play-unplugged-live",
     "band": "PRESS PLAY UNPLUGGED LIVE",
     "venue": "Electric City",
@@ -3704,6 +3584,19 @@
     "genre": "Jazz"
   },
   {
+    "id": "buffalo-iron-works-joey-harkum-2",
+    "band": "Joey Harkum",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-02-12T20:00:00-05:00",
+    "summary": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” text_color=”dark” text_align=”left” row_border_radius=”none”…",
+    "eventUrl": "https://buffaloironworks.com/event/joey-harkum-2/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
     "id": "electric-city-effin-heartbeats-tour",
     "band": "EFFIN – Heartbeats Tour",
     "venue": "Electric City",
@@ -3730,5 +3623,166 @@
       "kind": "website",
       "url": "https://mohawkplacebuffalo.com/events/"
     }
+  },
+  {
+    "id": "mr-goodbar-2027-02-12-2nd-floor-doors-freaky-styley-north-of-normal",
+    "band": "Freaky Styley & North of Normal",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-02-12T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-02-12-1st-floor-wasn-t-a-phase",
+    "band": "Wasn't A Phase",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-02-12T21:00:00-05:00",
+    "summary": "1st floor",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    }
+  },
+  {
+    "id": "bpo-bpo-little-kids-2027-02-13",
+    "band": "BPO Little Kids",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-02-13T10:00:00-05:00",
+    "summary": "This special morning session is designed for children ages 0 to 5 and the caregivers who love them. In the Kleinhans Mary Seaton Room, BPO musicians and community partners lead playful, age-appropriate musical activities that invite movement, sound, and discovery without the…",
+    "eventUrl": "https://bpo.org/event/bpo-little-kids/2027-02-13/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://bpo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "town-ballroom-the-trews-night-2",
+    "band": "The Trews [Night 2]",
+    "venue": "Town Ballroom",
+    "startsAt": "2027-02-13T19:00:00-05:00",
+    "eventUrl": "https://townballroom.com/event/the-trews-night-2/town-ballroom/buffalo-new-york/",
+    "source": {
+      "name": "Town Ballroom",
+      "kind": "website",
+      "url": "https://townballroom.com/events/"
+    }
+  },
+  {
+    "id": "bpo-lets-misbehave-2027-02-13",
+    "band": "Let’s Misbehave",
+    "venue": "Kleinhans Music Hall",
+    "startsAt": "2027-02-13T19:30:00-05:00",
+    "summary": "Ron Spigelman, conductor Tony DeSare, piano, vocals Aubrey Logan, trombone, vocals John Manzari, tap dance, vocals Cole Porter’s songs are witty, stylish, and full of charm, perfect for a night when you want to feel like you stepped into a smarter era. With Ron Spigelman…",
+    "eventUrl": "https://bpo.org/event/lets-misbehave/2027-02-13/",
+    "source": {
+      "name": "Kleinhans Music Hall",
+      "kind": "website",
+      "url": "https://bpo.org/events/"
+    },
+    "genre": "Classical"
+  },
+  {
+    "id": "buffalo-iron-works-workingmans-dead-20",
+    "band": "Workingman’s Dead",
+    "venue": "Buffalo Iron Works",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "eventUrl": "https://buffaloironworks.com/event/workingmans-dead-20/",
+    "source": {
+      "name": "Buffalo Iron Works",
+      "kind": "website",
+      "url": "https://buffaloironworks.com/events-calendar/"
+    }
+  },
+  {
+    "id": "electric-city-lil-mo-mozzarella",
+    "band": "Lil Mo Mozzarella",
+    "venue": "Electric City",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "price": "$23–$45",
+    "summary": "Lil Mo is a nationally touring stand-up comedian with a blue-collar edge, an unmistakable New York voice, and a style that is about as New York as they come. Born in Brooklyn and raised in Queens, he turns real life into big laughs, from jobsite chaos and family stories to…",
+    "eventUrl": "https://electriccity.com/events/lil-mo-mozzarella/",
+    "source": {
+      "name": "Electric City",
+      "kind": "website",
+      "url": "https://electriccity.com/"
+    },
+    "genre": "Comedy"
+  },
+  {
+    "id": "mohawk-place-2027-02-13-burt-fest-imperfect-necropsy-for-me-hardon-creat",
+    "band": "Burt Fest: Imperfect, Necropsy For Me, Hardon, Creating A Sinner, Under The Black, Acoustic Distortion Disorder, PotusxXx",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mohawk-place-2027-02-13-early-show-jony-james-band",
+    "band": "Early Show: Jony James Band",
+    "venue": "Mohawk Place",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "timeTbd": true,
+    "eventUrl": "https://mohawkplacebuffalo.com/events/",
+    "source": {
+      "name": "Mohawk Place",
+      "kind": "website",
+      "url": "https://mohawkplacebuffalo.com/events/"
+    }
+  },
+  {
+    "id": "mr-goodbar-2027-02-13-2nd-floor-doors-nickle-city-jazz",
+    "band": "Nickle City Jazz",
+    "venue": "Mr. Goodbar",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "summary": "2nd floor. Doors",
+    "eventUrl": "https://mrgoodbarbuffalo.com/calendar/",
+    "source": {
+      "name": "Mr. Goodbar",
+      "kind": "website",
+      "url": "https://mrgoodbarbuffalo.com/calendar/"
+    },
+    "genre": "Jazz"
+  },
+  {
+    "id": "the-caz-will-holton-presents-love-cadenza-xi-a-concert-with-a-purpose-13-feb",
+    "band": "Will Holton presents Love Cadenza XI: A Concert With a Purpose",
+    "venue": "The Caz",
+    "startsAt": "2027-02-13T20:00:00-05:00",
+    "price": "$60–$65",
+    "summary": "Doors 6:30 pm. Show 8:00 pm.",
+    "eventUrl": "https://www.thecazbuffalo.com/shows/will-holton-presents-love-cadenza-xi-a-concert-with-a-purpose-13-feb",
+    "source": {
+      "name": "The Caz",
+      "kind": "website",
+      "url": "https://www.thecazbuffalo.com/shows"
+    },
+    "genre": "Jazz"
+  },
+  {
+    "id": "jack-rabbit-jazz-brunch-with-banjo-juice-jazz-band-4-8tlty-dxkxw",
+    "band": "Jazz Brunch With Banjo Juice Jazz Band",
+    "venue": "Jack Rabbit",
+    "startsAt": "2027-02-14T13:00:00-05:00",
+    "eventUrl": "https://www.jackrabbitbuffalo.com/live-music-and-events/jazz-brunch-with-banjo-juice-jazz-band-4-8tlty-dxkxw",
+    "source": {
+      "name": "Jack Rabbit",
+      "kind": "website",
+      "url": "https://www.jackrabbitbuffalo.com/live-music-and-events"
+    },
+    "genre": "Jazz"
   }
 ]
